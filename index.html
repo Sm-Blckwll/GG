@@ -1,12 +1,29 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="pl" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
+  <!-- Apple Touch Icon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <!-- Android Chrome Icons -->
+  <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512x512.png">
+
+  <!-- Standard Favicons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="site.webmanifest">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gladiator Garage</title>
-  <meta name="description" content="Premium car detailing. Paint correction, ceramic coating, interior restoration. Łomża." />
+  <meta name="description" content="Profesjonalny detailing samoch<span data-i18n=" t54">od</span>owy. <span
+    data-i18n="t14">Korekta lakieru</span>, powłoka ceramiczna, renowacja wnętrza. Łomża." />
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=clash-display@600,700&display=swap"
+    rel="stylesheet">
 
   <style type="text/tailwindcss">
     @theme {
@@ -156,492 +173,1105 @@
     }
   </style>
 </head>
+
 <body>
 
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:px-4 focus:py-2 focus:bg-white focus:text-black text-sm">Skip to content</a>
+  <a href="#main"
+    class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:px-4 focus:py-2 focus:bg-white focus:text-black text-sm">Przejdź
+    do treści</a>
 
-<!-- ── NAV ──────────────────────────────────────────────────────── -->
-<header class="fixed inset-x-0 top-0 z-40 border-b div glass">
-  <div class="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between px-5 lg:px-8">
+  <!-- ── NAV ──────────────────────────────────────────────────────── -->
+  <header class="fixed inset-x-0 top-0 z-40 border-b div glass">
+    <div class="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between px-5 lg:px-8">
 
-    <a href="#top" aria-label="Gladiator Garage home" class="flex items-center gap-3">
-      <img src="logo-gg.jpg" style="width: 50px; border-radius: 50%; object-fit: cover;">
-      <span class="display text-sm tracking-[0.18em] uppercase" style="color:var(--copy)">Gladiator Garage</span>
-    </a>
+      <a href="#top" aria-label="Strona główna Gladiator Garage" class="flex items-center gap-3">
+        <img src="logo-gg.jpg" style="width: 50px; border-radius: 50%; object-fit: cover;">
+        <span class="display text-sm tracking-[0.18em] uppercase" style="color:var(--copy)">Gladiator Garage</span>
+      </a>
 
-    <nav aria-label="Primary" class="hidden gap-8 md:flex">
-      <a href="#services" class="text-sm muted hover:text-[var(--copy)] transition-colors">Services</a>
-      <a href="#results"  class="text-sm muted hover:text-[var(--copy)] transition-colors">Results</a>
-      <a href="#process"  class="text-sm muted hover:text-[var(--copy)] transition-colors">Process</a>
-      <a href="#pricing"  class="text-sm muted hover:text-[var(--copy)] transition-colors">Pricing</a>
-      <a href="#contact"  class="text-sm muted hover:text-[var(--copy)] transition-colors">Contact</a>
-    </nav>
+      <nav data-i18n-aria="main_nav" aria-label="Główna nawigacja" class="hidden gap-8 md:flex">
+        <a href="#services" class="text-sm muted hover:text-[var(--copy)] transition-colors"><span
+            data-i18n="t0">Usługi</span></a>
+        <a href="#results" class="text-sm muted hover:text-[var(--copy)] transition-colors"><span
+            data-i18n="t1">Realizacje</span></a>
+        <a href="#process" class="text-sm muted hover:text-[var(--copy)] transition-colors"><span
+            data-i18n="t2">Proces</span></a>
+        <a href="#pricing" class="text-sm muted hover:text-[var(--copy)] transition-colors"><span
+            data-i18n="t3">Cennik</span></a>
+        <a href="#contact" class="text-sm muted hover:text-[var(--copy)] transition-colors"><span
+            data-i18n="t4">Kontakt</span></a>
+      </nav>
 
-    <div class="flex items-center gap-3">
-      <button data-theme-toggle type="button" aria-label="Toggle colour mode"
-        class="flex h-9 w-9 items-center justify-center rounded border div hover:bg-white/5 transition-colors">
-        <svg class="icon-sun h-[17px] w-[17px]" style="color:var(--copy)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-        <svg class="icon-moon h-[17px] w-[17px]" style="color:var(--copy)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7.2 7.2 0 0 0 9.8 9.8Z"/></svg>
-      </button>
-      <a href="#contact" class="hidden md:inline-flex items-center justify-center rounded px-5 h-9 text-sm font-semibold btn-primary">Book now</a>
-    </div>
-  </div>
-</header>
-
-
-<main id="main">
-
-  <!-- HERO ──────────────────────────────────────────────────────── -->
-  <section id="top" class="relative overflow-hidden" style="min-height:92svh; display:flex; flex-direction:column; justify-content:flex-end;">
-
-    <!-- Full-bleed studio background -->
-    <div class="absolute inset-0">
-      <img
-        src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/ce53eef0df613930965b141b1303b1c110a2f673.jpg"
-        alt="Professional car detailing studio with inspection lighting"
-        width="1080" height="1350"
-        loading="eager"
-        decoding="async"
-        class="w-full h-full object-cover object-center"
-      />
-      <div class="absolute inset-0" style="background:linear-gradient(to top, var(--bg) 0%, rgba(0,0,0,0.55) 55%, rgba(0,0,0,0.15) 100%)"></div>
-    </div>
-
-    <!-- Hero copy over image -->
-    <div class="relative mx-auto w-full max-w-7xl px-5 pb-16 pt-28 lg:px-8 lg:pb-20">
-      <p class="fade text-s uppercase tracking-[0.42em] mb-5" style="color:var(--red)">Premium auto detailing · Łomża</p>
-      <h1 class="fade display text-6xl sm:text-7xl lg:text-[6.5rem] xl:text-[8rem] leading-[0.9] max-w-5xl" style="color:#fff;">
-        Precision.<br>Protection.<br>No compromise.
-      </h1>
-      <div class="fade mt-8 flex flex-col gap-3 sm:flex-row">
-        <a href="#pricing" class="inline-flex items-center justify-center rounded px-7 h-12 text-sm font-bold tracking-wide btn-primary">View packages</a>
-        <a href="#results" class="inline-flex items-center justify-center rounded px-7 h-12 text-sm font-semibold btn-ghost">See results</a>
-      </div>
-
-      <div class="fade mt-12 border-t pt-8 grid grid-cols-3 gap-4 max-w-md" style="border-color:rgba(255,255,255,0.15)">
-        <div>
-          <p class="text-3xl font-black" style="color:#fff; font-variant-numeric:tabular-nums">24h</p>
-          <p class="mt-1 text-xs uppercase tracking-[0.22em]" style="color:rgba(255,255,255,0.45)">Turnaround</p>
-        </div>
-        <div>
-          <p class="text-3xl font-black" style="color:#fff">5yr</p>
-          <p class="mt-1 text-xs uppercase tracking-[0.22em]" style="color:rgba(255,255,255,0.45)">Coating life</p>
-        </div>
-        <div>
-          <p class="text-3xl font-black" style="color:#fff">Free</p>
-          <p class="mt-1 text-xs uppercase tracking-[0.22em]" style="color:rgba(255,255,255,0.45)">Collection</p>
-        </div>
+      <div class="flex items-center gap-3">
+        <button data-lang-toggle type="button" aria-label="Switch to English"
+          class="flex h-9 items-center justify-center rounded border div hover:bg-white/5 transition-colors px-2.5 gap-1.5 text-xs font-semibold tracking-wider uppercase"
+          style="color:var(--copy); min-width:2.75rem;">
+          <span data-lang-label>EN</span>
+        </button>
+        <button data-theme-toggle type="button" data-i18n-aria="theme_toggle" aria-label="Przełącz tryb kolorów"
+          class="flex h-9 w-9 items-center justify-center rounded border div hover:bg-white/5 transition-colors">
+          <svg class="icon-sun h-[17px] w-[17px]" style="color:var(--copy)" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon h-[17px] w-[17px]" style="color:var(--copy)" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7.2 7.2 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+        <a href="#contact"
+          class="hidden md:inline-flex items-center justify-center rounded px-5 h-9 text-sm font-semibold btn-primary"><span
+            data-i18n="t5">Zarezerwuj</span></a>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- SERVICES ──────────────────────────────────────────────────── -->
-  <section id="services" class="border-t div py-24 lg:py-32">
-    <div class="mx-auto max-w-7xl px-5 lg:px-8">
-      <div class="fade grid gap-12 lg:grid-cols-[220px_1fr]">
-        <div>
-          <p class="text-xs uppercase tracking-[0.38em] red">Services</p>
-          <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]">What<br>we do</h2>
+
+  <main id="main">
+
+    <!-- HERO ──────────────────────────────────────────────────────── -->
+    <section id="top" class="relative overflow-hidden"
+      style="min-height:92svh; display:flex; flex-direction:column; justify-content:flex-end;">
+
+      <!-- Full-bleed studio background -->
+      <div class="absolute inset-0">
+        <img
+          src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/ce53eef0df613930965b141b1303b1c110a2f673.jpg"
+          alt="Profesjonalne studio detailingu samochodowego z oświetleniem inspekcyjnym" width="1080" height="1350"
+          loading="eager" decoding="async" class="w-full h-full object-cover object-center" />
+        <div class="absolute inset-0"
+          style="background:linear-gradient(to top, var(--bg) 0%, rgba(0,0,0,0.55) 55%, rgba(0,0,0,0.15) 100%)"></div>
+      </div>
+
+      <!-- Hero copy over image -->
+      <div class="relative mx-auto w-full max-w-7xl px-5 pb-16 pt-28 lg:px-8 lg:pb-20">
+        <p class="fade text-s uppercase tracking-[0.42em] mb-5" style="color:var(--red)"><span data-i18n="t6"><span
+              data-i18n="t63">Profesjonalny detailing samochodowy · Łomża</span></span></p>
+        <h1 class="fade display text-6xl sm:text-7xl lg:text-[6.5rem] xl:text-[8rem] leading-[0.9] max-w-5xl"
+          style="color:#fff;">
+          <span data-i18n="t7">Precyzja.<br>Ochrona.<br>Bez kompromisów.</span>
+        </h1>
+        <div class="fade mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#pricing"
+            class="inline-flex items-center justify-center rounded px-7 h-12 text-sm font-bold tracking-wide btn-primary"><span
+              data-i18n="t8">Zobacz pakiety</span></a>
+          <a href="#results"
+            class="inline-flex items-center justify-center rounded px-7 h-12 text-sm font-semibold btn-ghost"><span
+              data-i18n="t9">Zobacz realizacje</span></a>
         </div>
-        <div>
-          <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-            <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">Paint correction</h3>
-            <p class="text-sm leading-6 muted">Single and multi-stage polishing. Swirl marks, haze, and oxidation removed under inspection lighting with a gloss-meter finish check.</p>
+
+        <div class="fade mt-12 border-t pt-8 grid grid-cols-3 gap-4 max-w-md"
+          style="border-color:rgba(255,255,255,0.15)">
+          <div>
+            <p class="text-3xl font-black" style="color:#fff; font-variant-numeric:tabular-nums">24h</p>
+            <p class="mt-1 text-xs uppercase tracking-[0.22em]" style="color:rgba(255,255,255,0.45)"><span
+                data-i18n="t10">Czas realizacji</span></p>
           </div>
-          <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-            <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">Ceramic coating</h3>
-            <p class="text-sm leading-6 muted">Hydrophobic protection for paint, wheels, glass, and trim. 2, 3, and 5-year options. Applied only after full decontamination.</p>
+          <div>
+            <p class="text-3xl font-black" style="color:#fff">5yr</p>
+            <p class="mt-1 text-xs uppercase tracking-[0.22em]" style="color:rgba(255,255,255,0.45)"><span
+                data-i18n="t11">Żywotność powłoki</span></p>
           </div>
-          <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-            <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">Interior restoration</h3>
-            <p class="text-sm leading-6 muted">Deep vacuum, steam sanitation, leather conditioning, fabric extraction, and trim reset. Most interiors return to showroom standard in a single session.</p>
-          </div>
-          <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-            <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">Maintenance plans</h3>
-            <p class="text-sm leading-6 muted">Monthly and seasonal visits for coated vehicles. Protection topped up without repeating major correction work.</p>
-          </div>
-          <div class="fade pt-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-            <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">Concierge collection</h3>
-            <p class="text-sm leading-6 muted">We collect and return your vehicle across Łomża. Key logging, condition photos, and a full handover briefing included.</p>
+          <div>
+            <p class="text-3xl font-black" style="color:#fff">Free</p>
+            <p class="mt-1 text-xs uppercase tracking-[0.22em]" style="color:rgba(255,255,255,0.45)"><span
+                data-i18n="t12">Odbiór</span></p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- BEFORE / AFTER ────────────────────────────────────────────── -->
-  <section id="results" class="bg-layer border-t div py-24 lg:py-32">
-    <div class="mx-auto max-w-7xl px-5 lg:px-8">
-
-      <div class="fade mb-12">
-        <p class="text-xs uppercase tracking-[0.38em] red">Results</p>
-        <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]">The work speaks.</h2>
-        <p class="mt-4 text-sm leading-6 muted max-w-lg">Drag the handle to compare before and after. Every result is from a real vehicle treated in our studio.</p>
+    <!-- SERVICES ──────────────────────────────────────────────────── -->
+    <section id="services" class="border-t div py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade grid gap-12 lg:grid-cols-[220px_1fr]">
+          <div>
+            <p class="text-xs uppercase tracking-[0.38em] red">Usługi</p>
+            <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]"><span data-i18n="t13">Co<br>robimy</span></h2>
+          </div>
+          <div>
+            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
+              <h3
+                class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">
+                Korekta lakieru</h3>
+              <p class="text-sm leading-6 muted"><span data-i18n="t15">Polerowanie jedno- i wieloetapowe. Usuwanie rys
+                  hologramowych, zamgleń i utlenień w świetle inspekcyjnym z kontrolą połysku miernikiem.</span></p>
+            </div>
+            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
+              <h3
+                class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">
+                <span data-i18n="t16">Powłoka ceramiczna</span>
+              </h3>
+              <p class="text-sm leading-6 muted"><span data-i18n="t17">Hydrofilna ochrona lakieru, felg, szyb i
+                  plastików. Opcje na 2, 3 i 5 lat. Nakładana wyłącznie po pełnej dekontaminacji.</span></p>
+            </div>
+            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
+              <h3
+                class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">
+                <span data-i18n="t18">Renowacja wnętrza</span>
+              </h3>
+              <p class="text-sm leading-6 muted"><span data-i18n="t19">Głębokie odkurzanie, dezynfekcja parą,
+                  pielęgnacja skóry, ekstrakcja tapicerki i renowacja plastików. Większość wnętrz wraca do standardu
+                  salonowego w jednej sesji.</span></p>
+            </div>
+            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
+              <h3
+                class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">
+                <span data-i18n="t20">Plany serwisowe</span>
+              </h3>
+              <p class="text-sm leading-6 muted"><span data-i18n="t21">Wizyty miesięczne i sezonowe dla pojazdów z
+                  powłoką. Odnawianie ochrony bez konieczności ponownej korekty lakieru.</span></p>
+            </div>
+            <div class="fade pt-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
+              <h3
+                class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors">
+                <span data-i18n="t22">Odbiór concierge</span>
+              </h3>
+              <p class="text-sm leading-6 muted"><span data-i18n="t23">Odbieramy i dowozimy pojazd na terenie Łomży.
+                  Rejestracja kluczy, zdjęcia stanu pojazdu i pełny protokół zdawczo-odbiorczy w cenie.</span></p>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <!-- Slider grid -->
-      <div class="fade grid gap-6 lg:grid-cols-2  mb-6">
+    <!-- BEFORE / AFTER ────────────────────────────────────────────── -->
+    <section id="results" class="bg-layer border-t div py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
 
-        <!-- Slider 1 — Paint correction -->
-        <div>
-          <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;"
-            data-ba="1">
-            <!-- Before image (bottom layer) -->
-            <img class="ba-img ba-img-before"
-              src="1.png"
-              alt=""
-              width="1200" height="1600"
-              loading="lazy" decoding="async"
-            />
-            <!-- After image (top layer, clipped by JS) -->
-            <img class="ba-img ba-img-after"
-              src="2.png"
-              alt=""
-              width="1080" height="720"
-              loading="lazy" decoding="async"
-            />
-            <div class="ba-handle">
-              <div class="ba-knob">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5"/></svg>
+        <div class="fade mb-12">
+          <p class="text-xs uppercase tracking-[0.38em] red">Realizacje</p>
+          <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]"><span data-i18n="t24">Praca mówi sama za
+              siebie.</span></h2>
+          <p class="mt-4 text-sm leading-6 muted max-w-lg"><span data-i18n="t25">Przeciągnij suwak, aby porównać stan
+              przed i po. Każdy wynik pochodzi z prawdziwego pojazdu obsłużonego w naszym studiu.</span></p>
+        </div>
+
+        <!-- Slider grid -->
+        <div class="fade grid gap-6 lg:grid-cols-2  mb-6">
+
+          <!-- Slider 1 — Paint correction -->
+          <div>
+            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="1">
+              <!-- Before image (bottom layer) -->
+              <img class="ba-img ba-img-before" src="1.png" alt="" width="1200" height="1600" loading="lazy"
+                decoding="async" />
+              <!-- After image (top layer, clipped by JS) -->
+              <img class="ba-img ba-img-after" src="2.png" alt="" width="1080" height="720" loading="lazy"
+                decoding="async" />
+              <div class="ba-handle">
+                <div class="ba-knob">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 3L3 8l5 5M16 3l5 5-5 5" />
+                  </svg>
+                </div>
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After</span>
+            </div>
+
+          </div>
+
+          <!-- Slider 2 — Hood correction -->
+          <div>
+            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="2">
+              <!-- Before image (bottom layer) -->
+              <img class="ba-img ba-img-before" src="3.png"
+                alt="Grey car hood with visible swirl marks and scratches before correction" width="2048" height="2048"
+                loading="lazy" decoding="async" />
+              <!-- After image (top layer, clipped by JS) -->
+              <img class="ba-img ba-img-after" src="4.png"
+                alt="Polished black car hood being buffed showing high gloss finish" width="800" height="534"
+                loading="lazy" decoding="async" />
+              <div class="ba-handle">
+                <div class="ba-knob">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 3L3 8l5 5M16 3l5 5-5 5" />
+                  </svg>
+                </div>
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After</span>
+            </div>
+
+          </div>
+
+        </div>
+        <div class="fade grid gap-6 lg:grid-cols-2">
+
+          <!-- Slider 3 — Paint correction -->
+          <div>
+            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="1">
+              <!-- Before image (bottom layer) -->
+              <img class="ba-img ba-img-before" src="a.png" alt="" width="1200" height="1600" loading="lazy"
+                decoding="async" />
+              <!-- After image (top layer, clipped by JS) -->
+              <img class="ba-img ba-img-after" src="b.png" alt="" width="1080" height="720" loading="lazy"
+                decoding="async" />
+              <div class="ba-handle">
+                <div class="ba-knob">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 3L3 8l5 5M16 3l5 5-5 5" />
+                  </svg>
+                </div>
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After</span>
+            </div>
+
+          </div>
+
+          <!-- Slider 4 — Hood correction -->
+          <div>
+            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="2">
+              <!-- Before image (bottom layer) -->
+              <img class="ba-img ba-img-before" src="c.png"
+                alt="Grey car hood with visible swirl marks and scratches before correction" width="2048" height="2048"
+                loading="lazy" decoding="async" />
+              <!-- After image (top layer, clipped by JS) -->
+              <img class="ba-img ba-img-after" src="d.png"
+                alt="Polished black car hood being buffed showing high gloss finish" width="800" height="534"
+                loading="lazy" decoding="async" />
+              <div class="ba-handle">
+                <div class="ba-knob">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 3L3 8l5 5M16 3l5 5-5 5" />
+                  </svg>
+                </div>
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+      </div>
+    </section>
+
+    <!-- PROCESS ────────────────────────────────────────────────────── -->
+    <section id="process" class="border-t div py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade mb-14">
+          <p class="text-xs uppercase tracking-[0.38em] red">Proces</p>
+          <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]">From appraisal<br>to handover.</h2>
+        </div>
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
+            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">01</p>
+            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3"><span data-i18n="t27">Wycena zdalna</span>
+            </h3>
+            <p class="text-sm leading-6 muted"><span data-i18n="t28">Prześlij zdjęcia, przebieg i historię
+                przechowywania pojazdu. Rekomendacja i wycena w ciągu 24 godzin.</span></p>
+          </div>
+          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
+            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">02</p>
+            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3"><span data-i18n="t29">Potwierdzenie
+                pakietu</span></h3>
+            <p class="text-sm leading-6 muted"><span data-i18n="t30">Właściwy zakres usługi, dodatki i harmonogram
+                potwierdzone na piśmie przed rozpoczęciem prac.</span></p>
+          </div>
+          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
+            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">03</p>
+            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3"><span data-i18n="t31">Obróbka w
+                studiu</span></h3>
+            <p class="text-sm leading-6 muted"><span data-i18n="t32">Rejestracja przy przyjęciu. Korekta, zabezpieczenie
+                i kontrola jakości w pełnym oświetleniu inspekcyjnym.</span></p>
+          </div>
+          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
+            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">04</p>
+            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3"><span data-i18n="t33">Dokumentacja
+                wydania</span></h3>
+            <p class="text-sm leading-6 muted"><span data-i18n="t34">Zdjęcia przed i po, instrukcja pielęgnacji oraz
+                zaproszenie do planu serwisowego.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING ─────────────────────────────────────────────────────── -->
+    <section id="pricing" class="bg-layer border-t div py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade mb-14">
+          <p class="text-xs uppercase tracking-[0.38em] red">Pakiety</p>
+          <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]"><span data-i18n="t35">Uczciwy cennik.</span></h2>
+          <p class="mt-4 text-sm muted max-w-md"><span data-i18n="t36">Ceny wywoławcze. Ostateczny koszt potwierdzany po
+              wycenie — zawsze przed rozpoczęciem prac.</span></p>
+        </div>
+
+        <div class="fade grid gap-px"
+          style="background:var(--line); border:1px solid var(--line); border-radius:4px; overflow:hidden;">
+          <div class="grid lg:grid-cols-3 gap-px" style="background:var(--line)">
+            <div class="p-8 flex flex-col gap-6" style="background:var(--bg)">
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] faint">Essential</p>
+                <p class="mt-4 text-5xl font-black" style="font-variant-numeric:tabular-nums">£145</p>
+                <p class="mt-1 text-xs muted">od</p>
+              </div>
+              <p class="text-sm leading-6 muted border-t div pt-5">Safe exterior wash, wheel faces, interior vacuum,
+                glass clean, trim reset.</p>
+              <ul class="space-y-2 text-sm muted mt-auto">
+                <li class="flex gap-3"><span class="red font-bold">—</span>Safe hand wash</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Wheel &amp; tyre dressing</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Interior vacuum &amp; wipe</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Glass inside &amp; out</li>
+              </ul>
+            </div>
+
+            <div class="p-8 flex flex-col gap-6 relative" style="background:var(--layer)">
+              <div class="absolute top-4 right-4 text-xs uppercase tracking-[0.2em] font-bold px-3 py-1 rounded"
+                style="background:var(--red); color:#fff">Most booked</div>
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] faint">Signature</p>
+                <p class="mt-4 text-5xl font-black" style="font-variant-numeric:tabular-nums">£295</p>
+                <p class="mt-1 text-xs muted">od</p>
+              </div>
+              <p class="text-sm leading-6 muted border-t div pt-5">Adds deep interior, clay decontamination, gloss
+                enhancement, sealant.</p>
+              <ul class="space-y-2 text-sm muted mt-auto">
+                <li class="flex gap-3"><span class="red font-bold">—</span><span data-i18n="t43">Wszystko z pakietu
+                    Essential</span></li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Interior deep clean</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Clay bar decontamination</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Gloss enhancement &amp; sealant</li>
+              </ul>
+            </div>
+
+            <div class="p-8 flex flex-col gap-6" style="background:var(--bg)">
+              <div>
+                <p class="text-xs uppercase tracking-[0.28em] faint">Correction + Coat</p>
+                <p class="mt-4 text-5xl font-black" style="font-variant-numeric:tabular-nums">£795</p>
+                <p class="mt-1 text-xs muted">od</p>
+              </div>
+              <p class="text-sm leading-6 muted border-t div pt-5">Full correction, ceramic coat, wheel &amp; glass
+                treatment, maintenance plan.</p>
+              <ul class="space-y-2 text-sm muted mt-auto">
+                <li class="flex gap-3"><span class="red font-bold">—</span><span data-i18n="t48">Wszystko z pakietu
+                    Signature</span></li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Paint correction stages</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Ceramic coating (2–5yr)</li>
+                <li class="flex gap-3"><span class="red font-bold">—</span>Wheel &amp; glass protection</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="fade mt-5 text-xs muted"><span data-i18n="t37">Dodatki: komora silnika, pielęgnacja skóry, eliminacja
+            zapachów, odbiór concierge.</span></p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS ──────────────────────────────────────────────── -->
+    <section class="border-t div py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade grid gap-10 lg:grid-cols-3">
+          <blockquote class="space-y-4">
+            <p class="text-base leading-7 muted"><span data-i18n="t55">"Lakier znowu miał prawdziwą głębię. Korekta była
+                metodyczna, bez pośpiechu. Usługa odbioru sprawiła, że wszystko było bezproblemowe."</span></p>
+            <footer class="text-xs uppercase tracking-[0.22em] faint">— Mark T., BMW M3 Comp</footer>
+          </blockquote>
+          <blockquote class="space-y-4">
+            <p class="text-base leading-7 muted"><span data-i18n="t56">"Zamówiłem detailing Signature i skończyłem na
+                planie serwisowym dla obu aut. Najlepsza decyzja, jaką podjąłem dla moich samochodów."</span></p>
+            <footer class="text-xs uppercase tracking-[0.22em] faint">— Priya S., Range Rover Sport</footer>
+          </blockquote>
+          <blockquote class="space-y-4">
+            <p class="text-base leading-7 muted"><span data-i18n="t57">"Powłoka ceramiczna wytrzymała całą zimę.
+                Sprzedałem Porsche z góry za znacznie więcej niż oczekiwałem. Warta każdej złotówki."</span></p>
+            <footer class="text-xs uppercase tracking-[0.22em] faint">— James H., 992 Carrera S</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT ────────────────────────────────────────────────────── -->
+    <section id="contact" class="bg-layer border-t div py-24 lg:py-32">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade grid gap-16 lg:grid-cols-[1fr_1.5fr]">
+          <div>
+            <p class="text-xs uppercase tracking-[0.38em] red">Kontakt</p>
+            <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]"><span data-i18n="t58">Zacznij od
+                zdjęcia.</span></h2>
+            <p class="mt-5 text-sm leading-7 muted"><span data-i18n="t59">Prześlij kilka zdjęć lakieru i wnętrza.
+                Zarekomendujemy pakiet i wyślemy wycenę w ciągu 24 godzin — bez zobowiązań.</span></p>
+            <div class="mt-10 space-y-3 text-sm muted">
+              <p class="uppercase tracking-[0.14em] text-xs faint">Lokalizacja</p>
+              <p><span data-i18n="t61">Wizyty w studiu wyłącznie po umówieniu</span></p>
+              <p>Collection: Łomża</p>
+              <p class="mt-5 uppercase tracking-[0.14em] text-xs faint">Godziny</p>
+              <p><span data-i18n="t62">Pon – Sob · 08:00–18:00</span></p>
+            </div>
+            <div class="mt-8 space-y-3">
+              <p class="uppercase tracking-[0.14em] text-xs faint" data-i18n="socials_label">Obserwuj lub skontaktuj się
+                przez</p>
+              <div class="flex gap-4 pt-1">
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/rysiulaa" target="_blank" rel="noopener noreferrer"
+                  aria-label="Facebook — Gladiator Garage"
+                  class="flex items-center gap-2.5 text-sm muted hover:text-[var(--copy)] transition-colors group">
+                  <span
+                    class="flex h-9 w-9 items-center justify-center rounded border div group-hover:bg-white/5 transition-colors flex-shrink-0">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                      <path
+                        d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.095 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.532-4.697 1.313 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.887v2.253h3.328l-.532 3.49h-2.796V24C19.612 23.095 24 18.1 24 12.073z" />
+                    </svg>
+                  </span>
+                  <span>Facebook</span>
+                </a>
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer"
+                  aria-label="Instagram — Gladiator Garage"
+                  class="flex items-center gap-2.5 text-sm muted hover:text-[var(--copy)] transition-colors group">
+                  <span
+                    class="flex h-9 w-9 items-center justify-center rounded border div group-hover:bg-white/5 transition-colors flex-shrink-0">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </span>
+                  <span>Instagram</span>
+                </a>
               </div>
             </div>
-            <span class="ba-label ba-label-before">Before</span>
-            <span class="ba-label ba-label-after">After</span>
           </div>
-          
-        </div>
 
-        <!-- Slider 2 — Hood correction -->
-        <div>
-          <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;"
-            data-ba="2">
-            <!-- Before image (bottom layer) -->
-            <img class="ba-img ba-img-before"
-              src="3.png"
-              alt="Grey car hood with visible swirl marks and scratches before correction"
-              width="2048" height="2048"
-              loading="lazy" decoding="async"
-            />
-            <!-- After image (top layer, clipped by JS) -->
-            <img class="ba-img ba-img-after"
-              src="4.png"
-              alt="Polished black car hood being buffed showing high gloss finish"
-              width="800" height="534"
-              loading="lazy" decoding="async"
-            />
-            <div class="ba-handle">
-              <div class="ba-knob">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5"/></svg>
-              </div>
+          <form id="contact-form" aria-label="Booking enquiry" class="fade space-y-5" novalidate>
+
+            <!-- Honeypot: invisible to humans, bots auto-fill it -->
+            <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
+              <label for="gg_hp">Website</label>
+              <input type="text" id="gg_hp" name="gg_hp" tabindex="-1" autocomplete="off" value="" />
             </div>
-            <span class="ba-label ba-label-before">Before</span>
-            <span class="ba-label ba-label-after">After</span>
-          </div>
-          
-        </div>
 
-      </div>
-      <div class="fade grid gap-6 lg:grid-cols-2">
-
-        <!-- Slider 3 — Paint correction -->
-        <div>
-          <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;"
-            data-ba="1">
-            <!-- Before image (bottom layer) -->
-            <img class="ba-img ba-img-before"
-              src="a.png"
-              alt=""
-              width="1200" height="1600"
-              loading="lazy" decoding="async"
-            />
-            <!-- After image (top layer, clipped by JS) -->
-            <img class="ba-img ba-img-after"
-              src="b.png"
-              alt=""
-              width="1080" height="720"
-              loading="lazy" decoding="async"
-            />
-            <div class="ba-handle">
-              <div class="ba-knob">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5"/></svg>
-              </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="block space-y-2">
+                <span class="text-xs uppercase tracking-[0.2em] faint" data-i18n="form_name">Imię i nazwisko</span>
+                <input id="f-name" type="text" required autocomplete="name" placeholder="Jan Kowalski"
+                  class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
+              </label>
+              <label class="block space-y-2">
+                <span class="text-xs uppercase tracking-[0.2em] faint" data-i18n="form_email">E-mail</span>
+                <input id="f-email" type="email" required autocomplete="email" placeholder="jan@example.com"
+                  class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
+              </label>
+              <label class="block space-y-2 sm:col-span-2">
+                <span class="text-xs uppercase tracking-[0.2em] faint" data-i18n="form_phone">Telefon <span
+                    class="faint normal-case tracking-normal">(opcjonalnie)</span></span>
+                <input id="f-phone" type="tel" autocomplete="tel" placeholder="+48 500 000 000"
+                  class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
+              </label>
+              <label class="block space-y-2 sm:col-span-2">
+                <span class="text-xs uppercase tracking-[0.2em] faint" data-i18n="form_vehicle">Pojazd</span>
+                <input id="f-vehicle" type="text" autocomplete="off" placeholder="2023 Porsche Cayenne GTS"
+                  class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
+              </label>
+              <label class="block space-y-2 sm:col-span-2">
+                <span class="text-xs uppercase tracking-[0.2em] faint" data-i18n="form_service">Usługa</span>
+                <select id="f-service"
+                  class="block w-full h-11 rounded border div bg-[var(--layer)] px-4 text-sm outline-none focus:border-[var(--red)] transition-colors">
+                  <option data-i18n-opt="opt_sig">Signature detail</option>
+                  <option data-i18n-opt="opt_paint">Korekta lakieru</option>
+                  <option data-i18n-opt="opt_ceramic">Powłoka ceramiczna</option>
+                  <option data-i18n-opt="opt_interior">Renowacja wnętrza</option>
+                  <option data-i18n-opt="opt_maint">Plan serwisowy</option>
+                </select>
+              </label>
+              <label class="block space-y-2 sm:col-span-2">
+                <span class="text-xs uppercase tracking-[0.2em] faint" data-i18n="form_notes">Uwagi</span>
+                <textarea id="f-message" rows="4" placeholder="Stan lakieru, znane usterki, preferowany pakiet…"
+                  class="block w-full rounded border div bg-transparent px-4 py-3 text-sm outline-none focus:border-[var(--red)] transition-colors resize-none"></textarea>
+              </label>
             </div>
-            <span class="ba-label ba-label-before">Before</span>
-            <span class="ba-label ba-label-after">After</span>
-          </div>
-          
-        </div>
 
-        <!-- Slider 4 — Hood correction -->
-        <div>
-          <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;"
-            data-ba="2">
-            <!-- Before image (bottom layer) -->
-            <img class="ba-img ba-img-before"
-              src="c.png"
-              alt="Grey car hood with visible swirl marks and scratches before correction"
-              width="2048" height="2048"
-              loading="lazy" decoding="async"
-            />
-            <!-- After image (top layer, clipped by JS) -->
-            <img class="ba-img ba-img-after"
-              src="d.png"
-              alt="Polished black car hood being buffed showing high gloss finish"
-              width="800" height="534"
-              loading="lazy" decoding="async"
-            />
-            <div class="ba-handle">
-              <div class="ba-knob">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5"/></svg>
-              </div>
+            <div class="flex items-center justify-between gap-4 pt-1">
+              <p class="text-xs faint" data-i18n="form_response">Odpowiedź w ciągu 24 godzin.</p>
+              <button type="submit" id="form-submit-btn"
+                class="inline-flex items-center justify-center gap-2 rounded px-7 h-11 text-sm font-bold tracking-wide btn-primary">
+                <span data-i18n="t60">Wyślij wiadomość</span>
+              </button>
             </div>
-            <span class="ba-label ba-label-before">Before</span>
-            <span class="ba-label ba-label-after">After</span>
-          </div>
-          
-        </div>
 
+            <div id="form-feedback" role="alert" aria-live="polite"
+              class="hidden text-sm text-center py-3 px-4 rounded"></div>
+          </form>
+        </div>
       </div>
+    </section>
 
-      
+  </main>
 
-    </div>
-  </section>
-
-  <!-- PROCESS ────────────────────────────────────────────────────── -->
-  <section id="process" class="border-t div py-24 lg:py-32">
-    <div class="mx-auto max-w-7xl px-5 lg:px-8">
-      <div class="fade mb-14">
-        <p class="text-xs uppercase tracking-[0.38em] red">Process</p>
-        <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]">From appraisal<br>to handover.</h2>
-      </div>
-      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-          <p class="text-xs uppercase tracking-[0.28em] faint mb-5">01</p>
-          <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3">Remote appraisal</h3>
-          <p class="text-sm leading-6 muted">Send photos, mileage, and storage history. Recommendation and quote within 24 hours.</p>
-        </div>
-        <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-          <p class="text-xs uppercase tracking-[0.28em] faint mb-5">02</p>
-          <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3">Package confirmed</h3>
-          <p class="text-sm leading-6 muted">Correct service tier, add-ons, and timeline confirmed in writing before any work begins.</p>
-        </div>
-        <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-          <p class="text-xs uppercase tracking-[0.28em] faint mb-5">03</p>
-          <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3">Studio treatment</h3>
-          <p class="text-sm leading-6 muted">Logged on arrival. Corrected, protected, and quality-checked under full inspection lighting.</p>
-        </div>
-        <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-          <p class="text-xs uppercase tracking-[0.28em] faint mb-5">04</p>
-          <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3">Delivery notes</h3>
-          <p class="text-sm leading-6 muted">Before and after photographs, aftercare guide, and maintenance plan invitation.</p>
-        </div>
+  <!-- ── FOOTER ─────────────────────────────────────────────────────── -->
+  <footer class="border-t div">
+    <div
+      class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-6 text-xs faint sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <p>© 2026 Gladiator Garage Auto Detail · Łomża</p>
+      <div class="flex items-center gap-5">
+        <a href="#services" class="hover:text-[var(--copy)] transition-colors">Usługi</a>
+        <a href="#pricing" class="hover:text-[var(--copy)] transition-colors">Cennik</a>
+        <a href="#contact" class="hover:text-[var(--copy)] transition-colors">Kontakt</a>
+        <span class="opacity-30">·</span>
+        <a href="https://www.facebook.com/rysiulaa" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+          class="hover:text-[var(--copy)] transition-colors">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <path
+              d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.095 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.532-4.697 1.313 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.887v2.253h3.328l-.532 3.49h-2.796V24C19.612 23.095 24 18.1 24 12.073z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram" class="hover:text-[var(--copy)] transition-colors">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+          </svg>
+        </a>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <!-- PRICING ─────────────────────────────────────────────────────── -->
-  <section id="pricing" class="bg-layer border-t div py-24 lg:py-32">
-    <div class="mx-auto max-w-7xl px-5 lg:px-8">
-      <div class="fade mb-14">
-        <p class="text-xs uppercase tracking-[0.38em] red">Packages</p>
-        <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]">Honest pricing.</h2>
-        <p class="mt-4 text-sm muted max-w-md">Starting prices. Final cost confirmed after appraisal — always before work begins.</p>
-      </div>
-
-      <div class="fade grid gap-px" style="background:var(--line); border:1px solid var(--line); border-radius:4px; overflow:hidden;">
-        <div class="grid lg:grid-cols-3 gap-px" style="background:var(--line)">
-          <div class="p-8 flex flex-col gap-6" style="background:var(--bg)">
-            <div>
-              <p class="text-xs uppercase tracking-[0.28em] faint">Essential</p>
-              <p class="mt-4 text-5xl font-black" style="font-variant-numeric:tabular-nums">£145</p>
-              <p class="mt-1 text-xs muted">from</p>
-            </div>
-            <p class="text-sm leading-6 muted border-t div pt-5">Safe exterior wash, wheel faces, interior vacuum, glass clean, trim reset.</p>
-            <ul class="space-y-2 text-sm muted mt-auto">
-              <li class="flex gap-3"><span class="red font-bold">—</span>Safe hand wash</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Wheel &amp; tyre dressing</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Interior vacuum &amp; wipe</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Glass inside &amp; out</li>
-            </ul>
-          </div>
-
-          <div class="p-8 flex flex-col gap-6 relative" style="background:var(--layer)">
-            <div class="absolute top-4 right-4 text-xs uppercase tracking-[0.2em] font-bold px-3 py-1 rounded" style="background:var(--red); color:#fff">Most booked</div>
-            <div>
-              <p class="text-xs uppercase tracking-[0.28em] faint">Signature</p>
-              <p class="mt-4 text-5xl font-black" style="font-variant-numeric:tabular-nums">£295</p>
-              <p class="mt-1 text-xs muted">from</p>
-            </div>
-            <p class="text-sm leading-6 muted border-t div pt-5">Adds deep interior, clay decontamination, gloss enhancement, sealant.</p>
-            <ul class="space-y-2 text-sm muted mt-auto">
-              <li class="flex gap-3"><span class="red font-bold">—</span>Everything in Essential</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Interior deep clean</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Clay bar decontamination</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Gloss enhancement &amp; sealant</li>
-            </ul>
-          </div>
-
-          <div class="p-8 flex flex-col gap-6" style="background:var(--bg)">
-            <div>
-              <p class="text-xs uppercase tracking-[0.28em] faint">Correction + Coat</p>
-              <p class="mt-4 text-5xl font-black" style="font-variant-numeric:tabular-nums">£795</p>
-              <p class="mt-1 text-xs muted">from</p>
-            </div>
-            <p class="text-sm leading-6 muted border-t div pt-5">Full correction, ceramic coat, wheel &amp; glass treatment, maintenance plan.</p>
-            <ul class="space-y-2 text-sm muted mt-auto">
-              <li class="flex gap-3"><span class="red font-bold">—</span>Everything in Signature</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Paint correction stages</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Ceramic coating (2–5yr)</li>
-              <li class="flex gap-3"><span class="red font-bold">—</span>Wheel &amp; glass protection</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <p class="fade mt-5 text-xs muted">Add-ons: engine bay, leather treatment, odour elimination, concierge collection.</p>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS ──────────────────────────────────────────────── -->
-  <section class="border-t div py-20 lg:py-24">
-    <div class="mx-auto max-w-7xl px-5 lg:px-8">
-      <div class="fade grid gap-10 lg:grid-cols-3">
-        <blockquote class="space-y-4">
-          <p class="text-base leading-7 muted">"The paint had actual depth again. Correction was methodical, nothing rushed. The collection service made it effortless."</p>
-          <footer class="text-xs uppercase tracking-[0.22em] faint">— Mark T., BMW M3 Comp</footer>
-        </blockquote>
-        <blockquote class="space-y-4">
-          <p class="text-base leading-7 muted">"Booked a Signature detail, ended up putting both cars on the maintenance plan. Best decision I've made for the cars."</p>
-          <footer class="text-xs uppercase tracking-[0.22em] faint">— Priya S., Range Rover Sport</footer>
-        </blockquote>
-        <blockquote class="space-y-4">
-          <p class="text-base leading-7 muted">"Ceramic coat held through a full winter. Pre-sold the Porsche for significantly more than expected. Worth every penny."</p>
-          <footer class="text-xs uppercase tracking-[0.22em] faint">— James H., 992 Carrera S</footer>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT ────────────────────────────────────────────────────── -->
-  <section id="contact" class="bg-layer border-t div py-24 lg:py-32">
-    <div class="mx-auto max-w-7xl px-5 lg:px-8">
-      <div class="fade grid gap-16 lg:grid-cols-[1fr_1.5fr]">
-        <div>
-          <p class="text-xs uppercase tracking-[0.38em] red">Contact</p>
-          <h2 class="display mt-4 text-4xl lg:text-5xl leading-[0.95]">Start with a photo.</h2>
-          <p class="mt-5 text-sm leading-7 muted">Send a few shots of your paintwork and interior. We'll recommend a package and quote within 24 hours — no obligation.</p>
-          <div class="mt-10 space-y-3 text-sm muted">
-            <p class="uppercase tracking-[0.14em] text-xs faint">Location</p>
-            <p>Studio visits by appointment</p>
-            <p>Collection: Łomża</p>
-            <p class="mt-5 uppercase tracking-[0.14em] text-xs faint">Hours</p>
-            <p>Mon – Sat · 08:00–18:00</p>
-          </div>
-        </div>
-
-        <form aria-label="Booking enquiry" class="fade space-y-5">
-          <div class="grid gap-4 sm:grid-cols-2">
-            <label class="block space-y-2">
-              <span class="text-xs uppercase tracking-[0.2em] faint">Name</span>
-              <input type="text" placeholder="Alex Morgan" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-            </label>
-            <label class="block space-y-2">
-              <span class="text-xs uppercase tracking-[0.2em] faint">Email</span>
-              <input type="email" placeholder="alex@example.com" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-            </label>
-            <label class="block space-y-2 sm:col-span-2">
-              <span class="text-xs uppercase tracking-[0.2em] faint">Vehicle</span>
-              <input type="text" placeholder="2023 Porsche Cayenne GTS" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-            </label>
-            <label class="block space-y-2 sm:col-span-2">
-              <span class="text-xs uppercase tracking-[0.2em] faint">Service</span>
-              <select class="block w-full h-11 rounded border div bg-[var(--layer)] px-4 text-sm outline-none focus:border-[var(--red)] transition-colors">
-                <option>Signature detail</option>
-                <option>Paint correction</option>
-                <option>Ceramic coating</option>
-                <option>Interior restoration</option>
-                <option>Maintenance plan</option>
-              </select>
-            </label>
-            <label class="block space-y-2 sm:col-span-2">
-              <span class="text-xs uppercase tracking-[0.2em] faint">Notes</span>
-              <textarea rows="4" placeholder="Paint condition, known issues, pickup location, preferred dates…" class="block w-full rounded border div bg-transparent px-4 py-3 text-sm outline-none focus:border-[var(--red)] transition-colors resize-none"></textarea>
-            </label>
-          </div>
-          <div class="flex items-center justify-between gap-4 pt-1">
-            <p class="text-xs faint">Response within 24 hours.</p>
-            <button type="button" class="inline-flex items-center justify-center rounded px-7 h-11 text-sm font-bold tracking-wide btn-primary">Request estimate</button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<!-- ── FOOTER ─────────────────────────────────────────────────────── -->
-<footer class="border-t div">
-  <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-6 text-xs faint sm:flex-row sm:items-center sm:justify-between lg:px-8">
-    <p>© 2026 Gladiator Garage Auto Detail · Łomża</p>
-    <div class="flex gap-5">
-      <a href="#services" class="hover:text-[var(--copy)] transition-colors">Services</a>
-      <a href="#pricing"  class="hover:text-[var(--copy)] transition-colors">Pricing</a>
-      <a href="#contact"  class="hover:text-[var(--copy)] transition-colors">Contact</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-  // ── Theme toggle ────────────────────────────────────────
-  (() => {
-    const root = document.documentElement;
-    const btn  = document.querySelector('[data-theme-toggle]');
-    let theme  = 'dark';
-    root.setAttribute('data-theme', theme);
-    btn && btn.addEventListener('click', () => {
-      theme = theme === 'dark' ? 'light' : 'dark';
+  <script>
+    // ── Theme toggle ────────────────────────────────────────
+    (() => {
+      const root = document.documentElement;
+      const btn = document.querySelector('[data-theme-toggle]');
+      let theme = 'dark';
       root.setAttribute('data-theme', theme);
+      btn && btn.addEventListener('click', () => {
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+      });
+    })();
+
+    // ── Before / After sliders (clip-path approach) ────────
+    document.querySelectorAll('.ba-wrap').forEach(wrap => {
+      const afterImg = wrap.querySelector('.ba-img-after');
+      const handle = wrap.querySelector('.ba-handle');
+      let dragging = false;
+      let pct = 50;
+
+      function setPos(clientX) {
+        const rect = wrap.getBoundingClientRect();
+        pct = Math.max(1, Math.min(99, ((clientX - rect.left) / rect.width) * 100));
+        // Clip the after image from the right so only the left `pct`% is visible
+        afterImg.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+        handle.style.left = pct + '%';
+      }
+
+      // Initialise at 50%
+      setPos(wrap.getBoundingClientRect().left + wrap.getBoundingClientRect().width * 0.5);
+
+      // Mouse
+      wrap.addEventListener('mousedown', e => {
+        dragging = true;
+        setPos(e.clientX);
+        e.preventDefault();
+      });
+      window.addEventListener('mousemove', e => { if (dragging) setPos(e.clientX); });
+      window.addEventListener('mouseup', () => { dragging = false; });
+
+      // Touch
+      wrap.addEventListener('touchstart', e => {
+        dragging = true;
+        setPos(e.touches[0].clientX);
+      }, { passive: true });
+      window.addEventListener('touchmove', e => {
+        if (dragging) setPos(e.touches[0].clientX);
+      }, { passive: true });
+      window.addEventListener('touchend', () => { dragging = false; });
     });
-  })();
+  </script>
 
-  // ── Before / After sliders (clip-path approach) ────────
-  document.querySelectorAll('.ba-wrap').forEach(wrap => {
-    const afterImg = wrap.querySelector('.ba-img-after');
-    const handle   = wrap.querySelector('.ba-handle');
-    let dragging   = false;
-    let pct        = 50;
+  <script>
+    (function () {
+      var translations = {
+        "t0": {
+          "pl": "Usługi",
+          "en": "Services"
+        },
+        "t1": {
+          "pl": "Realizacje",
+          "en": "Results"
+        },
+        "t2": {
+          "pl": "Proces",
+          "en": "Process"
+        },
+        "t3": {
+          "pl": "Cennik",
+          "en": "Pricing"
+        },
+        "t4": {
+          "pl": "Kontakt",
+          "en": "Contact"
+        },
+        "t5": {
+          "pl": "Zarezerwuj",
+          "en": "Book now"
+        },
+        "t6": {
+          "pl": "Profesjonalny detailing samochodowy · Łomża",
+          "en": "Premium auto detailing · Łomża"
+        },
+        "t7": {
+          "pl": "Precyzja.<br>Ochrona.<br>Bez kompromisów.",
+          "en": "Precision.<br>Protection.<br>No compromise."
+        },
+        "t8": {
+          "pl": "Zobacz pakiety",
+          "en": "View packages"
+        },
+        "t9": {
+          "pl": "Zobacz realizacje",
+          "en": "See results"
+        },
+        "t10": {
+          "pl": "Czas realizacji",
+          "en": "Turnaround"
+        },
+        "t11": {
+          "pl": "Żywotność powłoki",
+          "en": "Coating life"
+        },
+        "t12": {
+          "pl": "Odbiór",
+          "en": "Collection"
+        },
+        "t13": {
+          "pl": "Co<br>robimy",
+          "en": "What<br>we do"
+        },
+        "t14": {
+          "pl": "Korekta lakieru",
+          "en": "Paint correction"
+        },
+        "t15": {
+          "pl": "Polerowanie jedno- i wieloetapowe. Usuwanie rys hologramowych, zamgleń i utlenień w świetle inspekcyjnym z kontrolą połysku miernikiem.",
+          "en": "Single and multi-stage polishing. Swirl marks, haze, and oxidation removed under inspection lighting with a gloss-meter finish check."
+        },
+        "t16": {
+          "pl": "Powłoka ceramiczna",
+          "en": "Ceramic coating"
+        },
+        "t17": {
+          "pl": "Hydrofilna ochrona lakieru, felg, szyb i plastików. Opcje na 2, 3 i 5 lat. Nakładana wyłącznie po pełnej dekontaminacji.",
+          "en": "Hydrophobic protection for paint, wheels, glass, and trim. 2, 3, and 5-year options. Applied only after full decontamination."
+        },
+        "t18": {
+          "pl": "Renowacja wnętrza",
+          "en": "Interior restoration"
+        },
+        "t19": {
+          "pl": "Głębokie odkurzanie, dezynfekcja parą, pielęgnacja skóry, ekstrakcja tapicerki i renowacja plastików. Większość wnętrz wraca do standardu salonowego w jednej sesji.",
+          "en": "Deep vacuum, steam sanitation, leather conditioning, fabric extraction, and trim reset. Most interiors return to showroom standard in a single session."
+        },
+        "t20": {
+          "pl": "Plany serwisowe",
+          "en": "Maintenance plans"
+        },
+        "t21": {
+          "pl": "Wizyty miesięczne i sezonowe dla pojazdów z powłoką. Odnawianie ochrony bez konieczności ponownej korekty lakieru.",
+          "en": "Monthly and seasonal visits for coated vehicles. Protection topped up without repeating major correction work."
+        },
+        "t22": {
+          "pl": "Odbiór concierge",
+          "en": "Concierge collection"
+        },
+        "t23": {
+          "pl": "Odbieramy i dowozimy pojazd na terenie Łomży. Rejestracja kluczy, zdjęcia stanu pojazdu i pełny protokół zdawczo-odbiorczy w cenie.",
+          "en": "We collect and return your vehicle across Łomża. Key logging, condition photos, and a full handover briefing included."
+        },
+        "t24": {
+          "pl": "Praca mówi sama za siebie.",
+          "en": "The work speaks."
+        },
+        "t25": {
+          "pl": "Przeciągnij suwak, aby porównać stan przed i po. Każdy wynik pochodzi z prawdziwego pojazdu obsłużonego w naszym studiu.",
+          "en": "Drag the handle to compare before and after. Every result is from a real vehicle treated in our studio."
+        },
+        "t26": {
+          "pl": "Od wyceny do odbioru.",
+          "en": "From appraisal to handover."
+        },
+        "t27": {
+          "pl": "Wycena zdalna",
+          "en": "Remote appraisal"
+        },
+        "t28": {
+          "pl": "Prześlij zdjęcia, przebieg i historię przechowywania pojazdu. Rekomendacja i wycena w ciągu 24 godzin.",
+          "en": "Send photos, mileage, and storage history. Recommendation and quote within 24 hours."
+        },
+        "t29": {
+          "pl": "Potwierdzenie pakietu",
+          "en": "Package confirmed"
+        },
+        "t30": {
+          "pl": "Właściwy zakres usługi, dodatki i harmonogram potwierdzone na piśmie przed rozpoczęciem prac.",
+          "en": "Correct service tier, add-ons, and timeline confirmed in writing before any work begins."
+        },
+        "t31": {
+          "pl": "Obróbka w studiu",
+          "en": "Studio treatment"
+        },
+        "t32": {
+          "pl": "Rejestracja przy przyjęciu. Korekta, zabezpieczenie i kontrola jakości w pełnym oświetleniu inspekcyjnym.",
+          "en": "Logged on arrival. Corrected, protected, and quality-checked under full inspection lighting."
+        },
+        "t33": {
+          "pl": "Dokumentacja wydania",
+          "en": "Delivery notes"
+        },
+        "t34": {
+          "pl": "Zdjęcia przed i po, instrukcja pielęgnacji oraz zaproszenie do planu serwisowego.",
+          "en": "Before and after photographs, aftercare guide, and maintenance plan invitation."
+        },
+        "t35": {
+          "pl": "Uczciwy cennik.",
+          "en": "Honest pricing."
+        },
+        "t36": {
+          "pl": "Ceny wywoławcze. Ostateczny koszt potwierdzany po wycenie — zawsze przed rozpoczęciem prac.",
+          "en": "Starting prices. Final cost confirmed after appraisal — always before work begins."
+        },
+        "t37": {
+          "pl": "Dodatki: komora silnika, pielęgnacja skóry, eliminacja zapachów, odbiór concierge.",
+          "en": "Add-ons: engine bay, leather treatment, odour elimination, concierge collection."
+        },
+        "t38": {
+          "pl": "Mycie i suszenie nadwozia",
+          "en": "Exterior wash &amp; dry"
+        },
+        "t39": {
+          "pl": "Usuwanie zanieczyszczeń żelazowych i smoły",
+          "en": "Iron fallout &amp; tar removal"
+        },
+        "t40": {
+          "pl": "Polerowanie jednostopniowe",
+          "en": "Single-stage polish"
+        },
+        "t41": {
+          "pl": "Uszczelniacz lakieru (12 miesięcy)",
+          "en": "Paint sealant (12 months)"
+        },
+        "t42": {
+          "pl": "Odkurzanie wnętrza i wycieranie powierzchni",
+          "en": "Interior vacuum &amp; wipe-down"
+        },
+        "t43": {
+          "pl": "Wszystko z pakietu Essential",
+          "en": "Everything in Essential"
+        },
+        "t44": {
+          "pl": "Wieloetapowa korekta lakieru",
+          "en": "Multi-stage paint correction"
+        },
+        "t45": {
+          "pl": "2-letnia powłoka ceramiczna",
+          "en": "2-year ceramic coating"
+        },
+        "t46": {
+          "pl": "Pełna ekstrakcja wnętrza",
+          "en": "Full interior extraction"
+        },
+        "t47": {
+          "pl": "Pielęgnacja skóry",
+          "en": "Leather conditioning"
+        },
+        "t48": {
+          "pl": "Wszystko z pakietu Signature",
+          "en": "Everything in Signature"
+        },
+        "t49": {
+          "pl": "5-letnia powłoka ceramiczna",
+          "en": "5-year ceramic coating"
+        },
+        "t50": {
+          "pl": "Powłoka na felgi",
+          "en": "Wheel coating"
+        },
+        "t51": {
+          "pl": "Powłoka na szyby",
+          "en": "Glass coating"
+        },
+        "t52": {
+          "pl": "Pełna renowacja wnętrza",
+          "en": "Full interior restoration"
+        },
+        "t53": {
+          "pl": "Uzyskaj wycenę",
+          "en": "Get a quote"
+        },
+        "t54": {
+          "pl": "od",
+          "en": "from"
+        },
+        "t55": {
+          "pl": "\"Lakier znowu miał prawdziwą głębię. Korekta była metodyczna, bez pośpiechu. Usługa odbioru sprawiła, że wszystko było bezproblemowe.\"",
+          "en": "\"The paint had actual depth again. Correction was methodical, nothing rushed. The collection service made it effortless.\""
+        },
+        "t56": {
+          "pl": "\"Zamówiłem detailing Signature i skończyłem na planie serwisowym dla obu aut. Najlepsza decyzja, jaką podjąłem dla moich samochodów.\"",
+          "en": "\"Booked a Signature detail, ended up putting both cars on the maintenance plan. Best decision I've made for the cars.\""
+        },
+        "t57": {
+          "pl": "\"Powłoka ceramiczna wytrzymała całą zimę. Sprzedałem Porsche z góry za znacznie więcej niż oczekiwałem. Warta każdej złotówki.\"",
+          "en": "\"Ceramic coat held through a full winter. Pre-sold the Porsche for significantly more than expected. Worth every penny.\""
+        },
+        "t58": {
+          "pl": "Zacznij od zdjęcia.",
+          "en": "Start with a photo."
+        },
+        "t59": {
+          "pl": "Prześlij kilka zdjęć lakieru i wnętrza. Zarekomendujemy pakiet i wyślemy wycenę w ciągu 24 godzin — bez zobowiązań.",
+          "en": "Send a few shots of your paintwork and interior. We'll recommend a package and quote within 24 hours — no obligation."
+        },
+        "t60": {
+          "pl": "Wyślij wiadomość",
+          "en": "Send message"
+        },
+        "t61": {
+          "pl": "Wizyty w studiu wyłącznie po umówieniu",
+          "en": "Studio visits by appointment"
+        },
+        "t62": {
+          "pl": "Pon – Sob · 08:00–18:00",
+          "en": "Mon – Sat · 08:00–18:00"
+        },
+        "t63": {
+          "pl": "Profesjonalny detailing samochodowy · Łomża",
+          "en": "Premium auto detailing · Łomża"
+        },
+        "t64": {
+          "pl": "Profesjonalny detailing · Łomża",
+          "en": "Premium detailing · Łomża"
+        },
+        "t65": {
+          "pl": "Wszelkie prawa zastrzeżone.",
+          "en": "All rights reserved."
+        },
+        "pl_name": {
+          "pl": "Imię i nazwisko",
+          "en": "Your name"
+        },
+        "pl_contact": {
+          "pl": "Telefon lub e-mail",
+          "en": "Phone or email"
+        },
+        "pl_desc": {
+          "pl": "Opisz swój samochód i czym chciałbyś się zająć…",
+          "en": "Describe your car and what you're looking to address…"
+        },
+        "theme_toggle": {
+          "pl": "Przełącz tryb kolorów",
+          "en": "Toggle colour mode"
+        },
+        "main_nav": {
+          "pl": "Główna nawigacja",
+          "en": "Primary"
+        }
+      };
+      var currentLang = 'pl';
 
-    function setPos(clientX) {
-      const rect = wrap.getBoundingClientRect();
-      pct = Math.max(1, Math.min(99, ((clientX - rect.left) / rect.width) * 100));
-      // Clip the after image from the right so only the left `pct`% is visible
-      afterImg.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
-      handle.style.left       = pct + '%';
-    }
+      function applyLang(lang) {
+        currentLang = lang;
+        // Update text spans
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (translations[key] && translations[key][lang]) {
+            el.innerHTML = translations[key][lang];
+          }
+        });
+        // Update placeholders
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n-placeholder');
+          if (translations[key] && translations[key][lang]) {
+            el.placeholder = translations[key][lang];
+          }
+        });
+        // Update aria-labels
+        document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n-aria');
+          if (translations[key] && translations[key][lang]) {
+            el.setAttribute('aria-label', translations[key][lang]);
+          }
+        });
+        // Update toggle button label
+        var label = document.querySelector('[data-lang-label]');
+        if (label) label.textContent = lang === 'pl' ? 'EN' : 'PL';
+        var toggleBtn = document.querySelector('[data-lang-toggle]');
+        if (toggleBtn) toggleBtn.setAttribute('aria-label', lang === 'pl' ? 'Switch to English' : 'Przełącz na polski');
 
-    // Initialise at 50%
-    setPos(wrap.getBoundingClientRect().left + wrap.getBoundingClientRect().width * 0.5);
+        // Update select options
+        document.querySelectorAll('[data-i18n-opt]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n-opt');
+          if (translations[key] && translations[key][lang]) {
+            el.textContent = translations[key][lang];
+          }
+        });
+        // Update standalone data-i18n elements (form labels etc)
+        document.querySelectorAll('[data-i18n]:not(span)').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (translations[key] && translations[key][lang]) {
+            el.innerHTML = translations[key][lang];
+          }
+        });
+        // Update html lang attr
+        document.documentElement.lang = lang;
+        // Update meta description
+        var metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) {
+          metaDesc.content = lang === 'pl'
+            ? 'Profesjonalny detailing samochodowy. Korekta lakieru, powłoka ceramiczna, renowacja wnętrza. Łomża.'
+            : 'Premium car detailing. Paint correction, ceramic coating, interior restoration. Łomża.';
+        }
+      }
 
-    // Mouse
-    wrap.addEventListener('mousedown', e => {
-      dragging = true;
-      setPos(e.clientX);
-      e.preventDefault();
-    });
-    window.addEventListener('mousemove', e => { if (dragging) setPos(e.clientX); });
-    window.addEventListener('mouseup',   ()  => { dragging = false; });
+      document.addEventListener('DOMContentLoaded', function () {
+        var toggleBtn = document.querySelector('[data-lang-toggle]');
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', function () {
+            applyLang(currentLang === 'pl' ? 'en' : 'pl');
+          });
+        }
+      });
+    })();
+  </script>
 
-    // Touch
-    wrap.addEventListener('touchstart', e => {
-      dragging = true;
-      setPos(e.touches[0].clientX);
-    }, { passive: true });
-    window.addEventListener('touchmove', e => {
-      if (dragging) setPos(e.touches[0].clientX);
-    }, { passive: true });
-    window.addEventListener('touchend',  ()  => { dragging = false; });
-  });
-</script>
+
+  <script>
+    /* ── Contact form — pure JS, no external services ──────────────── */
+    (function () {
+      var loadTime = Date.now();
+
+      var form = document.getElementById('contact-form');
+      var feedback = document.getElementById('form-feedback');
+      var submitBtn = document.getElementById('form-submit-btn');
+      if (!form) return;
+
+      /* ── Validation helpers ── */
+      function val(id) { return (document.getElementById(id) || {}).value || ''; }
+      function isEmail(s) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.trim()); }
+
+      function setError(inputId, msg) {
+        var el = document.getElementById(inputId);
+        if (!el) return;
+        el.style.borderColor = 'var(--red)';
+        var errId = inputId + '-err';
+        var existing = document.getElementById(errId);
+        if (existing) existing.remove();
+        var err = document.createElement('p');
+        err.id = errId;
+        err.textContent = msg;
+        err.style.cssText = 'font-size:.72rem;color:var(--red);margin-top:.25rem;';
+        el.parentNode.appendChild(err);
+      }
+
+      function clearErrors() {
+        form.querySelectorAll('input, textarea').forEach(function (el) {
+          el.style.borderColor = '';
+        });
+        form.querySelectorAll('[id$="-err"]').forEach(function (el) { el.remove(); });
+      }
+
+      function showFeedback(msg, success) {
+        if (!feedback) return;
+        feedback.textContent = msg;
+        feedback.className = 'text-sm text-center py-3 px-4 rounded ' +
+          (success
+            ? 'bg-green-900/30 text-green-300 border border-green-800/40'
+            : 'bg-red-900/30 text-red-300 border border-red-800/40');
+        feedback.classList.remove('hidden');
+        if (success) setTimeout(function () { feedback.classList.add('hidden'); }, 7000);
+      }
+
+      /* ── mailto builder — assembles a pre-filled mailto: link and opens it ── */
+      function buildMailto(data) {
+        var lang = document.documentElement.lang || 'pl';
+        var to = 'Bogdanwalkuski@gmail.com';
+        var subj = lang === 'pl'
+          ? 'Zapytanie — Gladiator Garage'
+          : 'Enquiry — Gladiator Garage';
+
+        var body = lang === 'pl'
+          ? `Imię: ${data.name}\nE-mail: ${data.email}\nTelefon: ${data.phone || '—'}\nPojazd: ${data.vehicle || '—'}\nUsługa: ${data.service}\n\nUwagi:\n${data.message || '—'}`
+          : `Name: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone || '—'}\nVehicle: ${data.vehicle || '—'}\nService: ${data.service}\n\nNotes:\n${data.message || '—'}`;
+
+        return 'mailto:' + to +
+          '?subject=' + encodeURIComponent(subj) +
+          '&body=' + encodeURIComponent(body);
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        clearErrors();
+
+        /* ── Anti-bot: honeypot ── */
+        var hp = form.querySelector('#gg_hp');
+        if (hp && hp.value.trim() !== '') return;
+
+        /* ── Anti-bot: timing (< 2.5 s = bot) ── */
+        if (Date.now() - loadTime < 2500) return;
+
+        var lang = document.documentElement.lang || 'pl';
+
+        /* ── Validation ── */
+        var name = val('f-name').trim();
+        var email = val('f-email').trim();
+        var vehicle = val('f-vehicle').trim();
+        var service = (document.getElementById('f-service') || {}).value || '';
+        var message = val('f-message').trim();
+        var phone = val('f-phone').trim();
+
+        var errors = false;
+
+        if (!name) {
+          setError('f-name', lang === 'pl' ? 'Podaj imię i nazwisko.' : 'Please enter your name.');
+          errors = true;
+        }
+        if (!isEmail(email)) {
+          setError('f-email', lang === 'pl' ? 'Podaj prawidłowy adres e-mail.' : 'Please enter a valid email.');
+          errors = true;
+        }
+        if (errors) return;
+
+        /* ── Build mailto and trigger ── */
+        var mailto = buildMailto({ name: name, email: email, phone: phone, vehicle: vehicle, service: service, message: message });
+        window.location.href = mailto;
+
+        /* ── Success feedback ── */
+        showFeedback(
+          lang === 'pl'
+            ? 'Otwieramy Twój program pocztowy z gotową wiadomością. Wystarczy ją wysłać!'
+            : 'Opening your email client with a pre-filled message — just hit send!',
+          true
+        );
+
+        /* Reset after short delay so user sees the message */
+        setTimeout(function () {
+          form.reset();
+          clearErrors();
+        }, 1500);
+      });
+
+      /* ── Live validation: clear error on re-type ── */
+      ['f-name', 'f-email'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', function () {
+          el.style.borderColor = '';
+          var err = document.getElementById(id + '-err');
+          if (err) err.remove();
+        });
+      });
+    })();
+  </script>
+
 </body>
+
 </html>
