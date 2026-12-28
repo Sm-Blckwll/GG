@@ -30,7 +30,7 @@
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 
   <script type="application/ld+json">
@@ -43,7 +43,7 @@
         "name": "Gladiator Garage",
         "url": "https://gladiator-garage.com/",
         "image": [
-          "https://gladiator-garage.com/img/hero.webp",
+          "https://gladiator-garage.com/hero.jpg",
           "https://gladiator-garage.com/logo-gg.jpg"
         ],
         "logo": "https://gladiator-garage.com/logo-gg.jpg",
@@ -132,263 +132,250 @@
     <p class="noscript-phone">Telefon: &#55;&#51;&#54; &#54;&#51;&#54; &#51;&#54;&#48;</p>
   </noscript>
 
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="/" aria-label="Gladiator Garage — strona główna">
-        <img src="/img/logo.webp" alt="Logo Gladiator Garage" width="64" height="64" />
-        <span>Gladiator Garage</span>
-      </a>
-      <nav class="nav-links" aria-label="Główna nawigacja">
-        <a href="#efekty">Efekty</a>
-        <a href="#uslugi">Usługi</a>
-        <a href="#odbior">Odbiór auta</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary" data-call-cta="header" href="#kontakt">Zadzwoń</a>
-      </div>
+  <header class="top">
+    <a class="brand" href="/" aria-label="Gladiator Garage — strona główna">
+      <img src="/img/logo-badge.webp" alt="Logo Gladiator Garage" width="46" height="46" />
+      <span>Gladiator Garage</span>
+    </a>
+    <nav aria-label="Główna nawigacja">
+      <a href="#efekty">Efekty</a>
+      <a href="#uslugi">Usługi</a>
+      <a href="#odbior">Odbiór auta</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="topr">
+      <span class="addr">Towarowa 37, Łomża</span>
+      <a class="btn primary sm" data-call-cta="header" href="#kontakt">Zadzwoń</a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div>
-          <h1>Myjnia ręczna i detailing w Łomży</h1>
-          <p class="lead">Myjemy i odświeżamy auta w ogrzewanej hali przy Towarowej 37. Na życzenie odbierzemy samochód spod domu i odstawimy z powrotem.</p>
-          <p class="proof">
-            <span>Towarowa 37, Łomża</span>
-            <span>Ogrzewana hala</span>
-            <span>Odbiór auta</span>
-            <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">100% poleceń na Facebooku</a>
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" data-call-cta="hero" href="#kontakt">Zadzwoń</a>
-            <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
-          </div>
+      <img class="heroimg" src="/hero.jpg" alt="Polerowanie lakieru w hali Gladiator Garage" width="2400" height="1600" fetchpriority="high" decoding="async" />
+      <div class="hc">
+        <h1>Myjnia ręczna i detailing w Łomży</h1>
+        <p>Myjemy i odświeżamy auta w ogrzewanej hali przy Towarowej 37. Na życzenie odbierzemy samochód spod domu i odstawimy z powrotem.</p>
+        <div class="ctas">
+          <a class="btn primary" data-call-cta="hero" href="#kontakt">Zadzwoń</a>
+          <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
         </div>
-        <figure class="hero-photo">
-          <img src="/img/hero.webp" alt="Polerowanie lakieru w hali Gladiator Garage" width="1600" height="1066" fetchpriority="high" decoding="async" />
-        </figure>
+        <div class="trust">
+          <span>Ogrzewana hala</span>
+          <span>Odbiór auta</span>
+          <a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">100% poleceń na Facebooku</a>
+        </div>
       </div>
     </section>
 
-    <section class="results" id="efekty">
+    <section id="efekty" class="res band">
       <div class="wrap">
-        <div class="section-head">
+        <div class="sh">
           <h2>Efekty z hali</h2>
           <p>Prawdziwe auta po czyszczeniu wnętrza. Zdjęcia przed i po, bez kadrowania.</p>
         </div>
-        <div class="ba-stack">
-          <article class="ba-card">
-            <h3>Podłoga bagażnika</h3>
-            <p class="caption">Dokładne czyszczenie wnętrza: z podłogi bagażnika zeszły kurz, piach i ślady po codziennym użytkowaniu.</p>
-            <div class="ba-pair">
-              <figure class="ba-shot">
+        <div class="pairs">
+          <div>
+            <div class="ba">
+              <figure>
                 <img src="/img/bagaznik-przed.webp" alt="Brudna podłoga bagażnika przed czyszczeniem" width="754" height="565" loading="lazy" decoding="async" />
                 <figcaption>Przed</figcaption>
               </figure>
-              <figure class="ba-shot">
+              <figure>
                 <img src="/img/bagaznik-po.webp" alt="Czysta podłoga bagażnika po czyszczeniu wnętrza" width="752" height="565" loading="lazy" decoding="async" />
                 <figcaption>Po</figcaption>
               </figure>
             </div>
-          </article>
-          <article class="ba-card portrait">
-            <h3>Próg drzwi i fotel kierowcy</h3>
-            <p class="caption">Czyszczenie wnętrza przy drzwiach: próg, listwa i okolice fotela po stronie kierowcy.</p>
-            <div class="ba-pair">
-              <figure class="ba-shot">
+            <div class="cap">
+              <h3>Podłoga bagażnika</h3>
+              <p>Dokładne czyszczenie wnętrza: z podłogi bagażnika zeszły kurz, piach i ślady po codziennym użytkowaniu.</p>
+            </div>
+          </div>
+          <div>
+            <div class="ba">
+              <figure>
                 <img src="/img/prog-przed.webp" alt="Zabrudzony próg drzwi i fotel przed czyszczeniem wnętrza" width="711" height="859" loading="lazy" decoding="async" />
                 <figcaption>Przed</figcaption>
               </figure>
-              <figure class="ba-shot">
+              <figure>
                 <img src="/img/prog-po.webp" alt="Czysty próg drzwi i fotel po czyszczeniu wnętrza" width="711" height="861" loading="lazy" decoding="async" />
                 <figcaption>Po</figcaption>
               </figure>
             </div>
-          </article>
+            <div class="cap">
+              <h3>Próg drzwi i fotel kierowcy</h3>
+              <p>Czyszczenie wnętrza przy drzwiach: próg, listwa i okolice fotela po stronie kierowcy.</p>
+            </div>
+          </div>
         </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" data-call-cta="link" href="#kontakt">Chcesz taki efekt? Zadzwoń</a>
-          <a class="btn btn-secondary" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Więcej realizacji na Facebooku</a>
+        <div class="ctas">
+          <a class="btn primary" data-call-cta="link" href="#kontakt">Chcesz taki efekt? Zadzwoń</a>
+          <a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Więcej realizacji na Facebooku</a>
         </div>
       </div>
     </section>
 
-    <section id="uslugi">
+    <section id="uslugi" class="svc">
       <div class="wrap">
-        <div class="section-head">
+        <div class="sh">
           <h2>Usługi</h2>
           <p>Cztery jasne zakresy. Szczegóły i wycenę ustalamy pod konkretne auto.</p>
         </div>
-        <div class="service-list">
-          <article class="service">
+        <div class="grid2">
+          <article>
             <h3>Mycie ręczne i osuszanie</h3>
-            <p>Dokładne mycie nadwozia, felg i wnęk, bezpieczne dla lakieru. <a href="/myjnia-reczna-lomza/">Mycie ręczne w Łomży</a></p>
+            <div>
+              <p>Dokładne mycie nadwozia, felg i wnęk, bezpieczne dla lakieru.</p>
+              <a class="u" href="/myjnia-reczna-lomza/">Mycie ręczne w Łomży</a>
+            </div>
           </article>
-          <article class="service">
+          <article>
             <h3>Wnętrze i pranie tapicerki</h3>
-            <p>Odkurzanie, czyszczenie plastików oraz pranie foteli, kanapy i wykładzin. Możesz umówić też same fotele. <a href="/pranie-tapicerki-lomza/">Pranie tapicerki w Łomży</a></p>
+            <div>
+              <p>Odkurzanie, czyszczenie plastików oraz pranie foteli, kanapy i wykładzin. Możesz umówić też same fotele.</p>
+              <a class="u" href="/pranie-tapicerki-lomza/">Pranie tapicerki w Łomży</a>
+            </div>
           </article>
-          <article class="service">
+          <article>
             <h3>Polerowanie i woskowanie lakieru</h3>
-            <p>Odświeżenie lakieru i przywrócenie głębi koloru: polerowanie One-Step, wosk Collinite, Quick Detailer. <a href="/polerowanie-lakieru-lomza/">Polerowanie lakieru w Łomży</a></p>
+            <div>
+              <p>Odświeżenie lakieru i przywrócenie głębi koloru: polerowanie One-Step, wosk Collinite, Quick Detailer.</p>
+              <a class="u" href="/polerowanie-lakieru-lomza/">Polerowanie lakieru w Łomży</a>
+            </div>
           </article>
-          <article class="service">
+          <article>
             <h3>Przygotowanie auta do sprzedaży</h3>
-            <p>Kompleksowe odświeżenie wnętrza i nadwozia, żeby auto dobrze wyglądało na zdjęciach i przy oględzinach. <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Przygotowanie auta do sprzedaży</a></p>
+            <div>
+              <p>Kompleksowe odświeżenie wnętrza i nadwozia, żeby auto dobrze wyglądało na zdjęciach i przy oględzinach.</p>
+              <a class="u" href="/przygotowanie-auta-do-sprzedazy-lomza/">Przygotowanie auta do sprzedaży</a>
+            </div>
           </article>
         </div>
-        <p class="aside-line">Czyścimy też motocykle w tej samej hali. <a href="/auto-detailing-lomza/">Auto detailing i czyszczenie motocykli</a></p>
-        <p class="note">Dokładną wycenę podajemy przez telefon albo po zdjęciu auta na Messengerze — bez sztywnych pakietów.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" data-call-cta="full" href="#kontakt">Zadzwoń</a>
-          <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
-        </div>
+        <p class="note">Czyścimy też motocykle w tej samej hali. <a class="u" href="/auto-detailing-lomza/">Auto detailing i czyszczenie motocykli</a><br />Dokładną wycenę podajemy przez telefon albo po zdjęciu auta na Messengerze — bez sztywnych pakietów.</p>
       </div>
     </section>
 
-    <section id="odbior">
+    <section id="odbior" class="sec band">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Jak to działa i odbiór auta</h2>
-          <p>Trzy kroki od telefonu do czystego auta. Odbiór spod domu działa lokalnie; z dalszych miejscowości przyjeżdżasz na Towarową 37.</p>
-        </div>
+        <h2>Jak to działa i odbiór auta</h2>
         <ol class="steps">
           <li>
-            <span class="step-num">1</span>
+            <span>1</span>
             <h3>Dzwonisz lub piszesz</h3>
             <p>Umawiamy zakres i termin. Wycenę podajemy przez telefon albo po zdjęciu auta na Messengerze.</p>
           </li>
           <li>
-            <span class="step-num">2</span>
+            <span>2</span>
             <h3>Przyjeżdżasz lub odbieramy auto</h3>
             <p>Przywozisz auto na Towarową 37 albo, jeśli jesteś lokalnie, odbieramy je spod domu.</p>
           </li>
           <li>
-            <span class="step-num">3</span>
+            <span>3</span>
             <h3>Odbierasz czyste auto lub odstawiamy pod dom</h3>
             <p>Po pracy w hali odbierasz auto na miejscu albo odstawiamy je z powrotem pod dom.</p>
           </li>
         </ol>
-        <div class="area-split">
-          <article class="area-block">
+        <div class="areas">
+          <div>
             <h3>Odbiór i odstawienie spod domu</h3>
             <p>Łomża, Piątnica, Jeziorko i najbliższe okolice. Odbieramy samochód i odstawiamy go po myciu albo czyszczeniu.</p>
-          </article>
-          <article class="area-block">
+          </div>
+          <div>
             <h3>Klienci, którzy przyjeżdżają</h3>
-            <p>Nowogród, Zbójna, Zambrów, Kolno, Ostrołęka, Białystok. Dojeżdżasz na Towarową 37 w Łomży i odbierasz auto po umówionym terminie.</p>
-          </article>
+            <p>Nowogród, Zbójna, Zambrów, Kolno, Ostrołęka, Białystok. Dojeżdżasz na Towarową 37 w Łomży.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="hall" id="hala">
-      <div class="wrap hall-grid">
+    <section class="sec" id="hala">
+      <div class="wrap two">
         <h2>Ogrzewana hala przez cały rok</h2>
         <div>
           <p>Zimą na drogach jest sól i błoto pośniegowe, a auto i tak trzeba umyć. W ogrzewanej hali myjemy nadwozie, osuszamy je i czyścimy wnętrze bez czekania na lepszą pogodę.</p>
-          <p class="note">Po praniu fotele schną w ciepłym pomieszczeniu. Lakier po myciu możemy zabezpieczyć woskiem Collinite, żeby sól mniej trzymała się karoserii.</p>
+          <p>Po praniu fotele schną w ciepłym pomieszczeniu. Lakier po myciu możemy zabezpieczyć woskiem Collinite, żeby sól mniej trzymała się karoserii.</p>
         </div>
       </div>
     </section>
 
-    <section class="reviews" id="opinie">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Opinie</h2>
-        </div>
-        <div class="review-grid">
-          <blockquote>
-            <p>„Polecam! Widać, że sercem wykonywana praca i pasją.”</p>
-            <footer>
-              Opinia na Facebooku ·
-              <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Gladiator Garage</a>
-            </footer>
-          </blockquote>
-          <div class="review-meta">
-            <strong>100% poleceń</strong>
-            <p>8 opinii na Facebooku</p>
-            <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Zobacz opinie na Facebooku</a>
-          </div>
+    <section class="sec band" id="opinie">
+      <div class="wrap review">
+        <blockquote>„Polecam! Widać, że sercem wykonywana praca i pasją.”</blockquote>
+        <p>100% poleceń · 8 opinii na Facebooku · <a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Zobacz opinie na Facebooku</a></p>
+      </div>
+    </section>
+
+    <section class="sec" id="faq">
+      <div class="wrap two">
+        <h2>Pytania przed telefonem</h2>
+        <div class="faq">
+          <details open>
+            <summary>Jak wygląda wycena i od czego zależy cena?</summary>
+            <p>Cena zależy od wielkości auta i stopnia zabrudzenia. Szybką wycenę podajemy telefonicznie albo po zdjęciu auta na Messengerze.</p>
+          </details>
+          <details>
+            <summary>Jak działa odbiór i odstawienie auta?</summary>
+            <p>W Łomży, Piątnicy, Jeziorku i najbliższych okolicach odbieramy auto spod domu i odstawiamy je z powrotem. Z Nowogrodu, Zbójnej, Zambrowa, Kolna, Ostrołęki i Białegostoku klienci zwykle przyjeżdżają na Towarową 37.</p>
+          </details>
+          <details>
+            <summary>Czy myjecie i pierzecie tapicerkę zimą?</summary>
+            <p>Tak. Prace są w ogrzewanej hali, więc myjemy auta i pierzemy tapicerkę także zimą. Wnętrze schnie w ciepłym pomieszczeniu.</p>
+          </details>
+          <details>
+            <summary>Czy trzeba umawiać się wcześniej?</summary>
+            <p>Najlepiej zadzwonić albo napisać na Messengerze i umówić termin. Wtedy wiemy, kiedy auto ma być gotowe, także przy odbiorze spod domu.</p>
+          </details>
+          <details>
+            <summary>Czy można umówić samo pranie foteli albo samo mycie ręczne?</summary>
+            <p>Tak. Można umówić samo mycie ręczne i osuszanie albo samo pranie foteli, bez pełnego zakresu.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Pytania przed telefonem</h2>
-        </div>
-        <details open>
-          <summary>Jak wygląda wycena i od czego zależy cena?</summary>
-          <p>Cena zależy od wielkości auta i stopnia zabrudzenia. Szybką wycenę podajemy telefonicznie albo po zdjęciu auta na Messengerze.</p>
-        </details>
-        <details>
-          <summary>Jak działa odbiór i odstawienie auta?</summary>
-          <p>W Łomży, Piątnicy, Jeziorku i najbliższych okolicach odbieramy auto spod domu i odstawiamy je z powrotem. Z Nowogrodu, Zbójnej, Zambrowa, Kolna, Ostrołęki i Białegostoku klienci zwykle przyjeżdżają na Towarową 37.</p>
-        </details>
-        <details>
-          <summary>Czy myjecie i pierzecie tapicerkę zimą?</summary>
-          <p>Tak. Prace są w ogrzewanej hali, więc myjemy auta i pierzemy tapicerkę także zimą. Wnętrze schnie w ciepłym pomieszczeniu.</p>
-        </details>
-        <details>
-          <summary>Czy trzeba umawiać się wcześniej?</summary>
-          <p>Najlepiej zadzwonić albo napisać na Messengerze i umówić termin. Wtedy wiemy, kiedy auto ma być gotowe, także przy odbiorze spod domu.</p>
-        </details>
-        <details>
-          <summary>Czy można umówić samo pranie foteli albo samo mycie ręczne?</summary>
-          <p>Tak. Można umówić samo mycie ręczne i osuszanie albo samo pranie foteli, bez pełnego zakresu.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="contact" id="kontakt">
-      <div class="wrap contact-grid">
+    <section id="kontakt" class="sec contact">
+      <div class="wrap two">
         <div>
           <h2>Kontakt i dojazd</h2>
-          <a class="phone-xl" data-call-cta="number" href="#kontakt">Zadzwoń</a>
+          <a class="phone" data-call-cta="number" href="#kontakt">Zadzwoń</a>
           <address>Towarowa 37, 18-400 Łomża</address>
-          <p class="muted">Odbiór spod domu: Łomża, Piątnica, Jeziorko i najbliższe okolice. Dojazd na miejsce: Nowogród, Zbójna, Zambrów, Kolno, Ostrołęka, Białystok.</p>
-          <a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Towarowa+37%2C+18-400+%C5%81om%C5%BCa" target="_blank" rel="noopener noreferrer">Wyznacz trasę w Google Maps</a>
+          <p>Odbiór spod domu: Łomża, Piątnica, Jeziorko i najbliższe okolice. Dojazd: Nowogród, Zbójna, Zambrów, Kolno, Ostrołęka, Białystok.</p>
+          <p><a class="u" href="https://www.google.com/maps/search/?api=1&query=Towarowa+37%2C+18-400+%C5%81om%C5%BCa" target="_blank" rel="noopener noreferrer">Wyznacz trasę w Google Maps</a></p>
         </div>
         <div>
-          <p class="muted">Najszybciej umówisz termin telefonicznie. Jeśli wolisz napisać, wyślij wiadomość na Messengerze — możesz dołączyć zdjęcie auta do wyceny.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" data-call-cta="full" href="#kontakt">Zadzwoń</a>
-            <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
+          <p>Najszybciej umówisz termin telefonicznie. Jeśli wolisz napisać, wyślij wiadomość na Messengerze — możesz dołączyć zdjęcie auta do wyceny.</p>
+          <div class="ctas">
+            <a class="btn primary" data-call-cta="full" href="#kontakt">Zadzwoń</a>
+            <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
           </div>
-          <p class="note"><a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Strona na Facebooku</a>, gdy Messenger nie otworzy się w przeglądarce.</p>
+          <p class="note"><a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Strona na Facebooku</a>, gdy Messenger nie otworzy się w przeglądarce.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-grid">
+    <div class="wrap foot">
       <div>
-        <p class="footer-brand">Gladiator Garage</p>
-        <p class="footer-meta">Towarowa 37, 18-400 Łomża</p>
-        <p class="footer-meta"><a data-call-cta="number" href="#kontakt">Zadzwoń</a></p>
+        <strong>Gladiator Garage</strong>
+        <p>Towarowa 37, 18-400 Łomża</p>
+        <p><a data-call-cta="number" href="#kontakt">Zadzwoń</a></p>
       </div>
-      <nav class="footer-links" aria-label="Usługi">
-        <a href="/myjnia-reczna-lomza/">Myjnia ręczna</a>
-        <a href="/pranie-tapicerki-lomza/">Pranie tapicerki</a>
-        <a href="/polerowanie-lakieru-lomza/">Polerowanie lakieru</a>
-        <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Auto do sprzedaży</a>
+      <nav aria-label="Usługi">
+        <a href="/myjnia-reczna-lomza/">Mycie ręczne i osuszanie</a>
+        <a href="/pranie-tapicerki-lomza/">Wnętrze i pranie tapicerki</a>
+        <a href="/polerowanie-lakieru-lomza/">Polerowanie i woskowanie lakieru</a>
+        <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Przygotowanie auta do sprzedaży</a>
         <a href="/auto-detailing-lomza/">Detailing i motocykle</a>
       </nav>
-      <div class="footer-social">
+      <nav aria-label="Social">
         <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Facebook</a>
         <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer">Instagram</a>
-      </div>
+      </nav>
     </div>
   </footer>
 
   <div class="callbar" role="region" aria-label="Szybki kontakt">
-    <a class="btn btn-primary callbar-call" data-call-cta="bar" href="#kontakt">
+    <a class="btn primary callbar-call" data-call-cta="bar" href="#kontakt">
       <span class="bar-main">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z" />
@@ -397,7 +384,7 @@
       </span>
       <span data-phone></span>
     </a>
-    <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz</a>
+    <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz</a>
   </div>
 
   <script src="/contact-guard.js" defer></script>

@@ -26,7 +26,7 @@
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">
   {
@@ -115,44 +115,39 @@
   <noscript>
     <p class="noscript-phone">Telefon: &#55;&#51;&#54; &#54;&#51;&#54; &#51;&#54;&#48;</p>
   </noscript>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="/" aria-label="Gladiator Garage — strona główna">
-        <img src="/img/logo.webp" alt="Logo Gladiator Garage" width="64" height="64" />
-        <span>Gladiator Garage</span>
-      </a>
-      <nav class="nav-links" aria-label="Główna nawigacja">
-        <a href="/#efekty">Efekty</a>
-        <a href="/#uslugi">Usługi</a>
-        <a href="/#odbior">Odbiór auta</a>
-        <a href="/#kontakt">Kontakt</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary" data-call-cta="header" href="/#kontakt">Zadzwoń</a>
-      </div>
+  <header class="top">
+    <a class="brand" href="/" aria-label="Gladiator Garage — strona główna">
+      <img src="/img/logo-badge.webp" alt="Logo Gladiator Garage" width="46" height="46" />
+      <span>Gladiator Garage</span>
+    </a>
+    <nav aria-label="Główna nawigacja">
+      <a href="/#efekty">Efekty</a>
+      <a href="/#uslugi">Usługi</a>
+      <a href="/#odbior">Odbiór auta</a>
+      <a href="/#kontakt">Kontakt</a>
+    </nav>
+    <div class="topr">
+      <span class="addr">Towarowa 37, Łomża</span>
+      <a class="btn primary sm" data-call-cta="header" href="/#kontakt">Zadzwoń</a>
     </div>
   </header>
   <main id="main">
     <section class="page-hero">
-      <div class="wrap page-hero-grid">
-        <div>
-          <p class="crumbs"><a href="/">Strona główna</a> · Myjnia ręczna w Łomży</p>
-          <h1>Myjnia ręczna w Łomży</h1>
-          <p class="lead">Myjemy auto ręcznie i dokładnie osuszamy. Felgi, wnęki i nadwozie czyścimy w ogrzewanej hali przy Towarowej 37, także zimą.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" data-call-cta="hero" href="/#kontakt">Zadzwoń</a>
-            <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
-          </div>
+      <img class="heroimg" src="/img/hero.webp" alt="Pielęgnacja lakieru po myciu w Gladiator Garage" width="1600" height="1066" fetchpriority="high" decoding="async" />
+      <div class="hc">
+        <p class="crumbs"><a href="/">Strona główna</a> · Myjnia ręczna w Łomży</p>
+        <h1>Myjnia ręczna w Łomży</h1>
+        <p>Myjemy auto ręcznie i dokładnie osuszamy. Felgi, wnęki i nadwozie czyścimy w ogrzewanej hali przy Towarowej 37, także zimą.</p>
+        <div class="ctas">
+          <a class="btn primary" data-call-cta="hero" href="/#kontakt">Zadzwoń</a>
+          <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
         </div>
-        <figure class="hero-photo">
-          <img src="/img/hero.webp" alt="Pielęgnacja lakieru po myciu w Gladiator Garage" width="1600" height="1066" fetchpriority="high" decoding="async" />
-        </figure>
       </div>
     </section>
 
-    <section>
+    <section class="sec">
       <div class="wrap">
-        <div class="section-head">
+        <div class="sh">
           <h2>Co obejmuje mycie ręczne</h2>
         </div>
         <ul class="checklist">
@@ -162,78 +157,60 @@
           <li><strong>Opcjonalnie wosk.</strong> Po myciu możemy zabezpieczyć lakier woskiem Collinite i Quick Detailerem.</li>
         </ul>
         <p class="note">Dokładną wycenę podajemy przez telefon albo po zdjęciu auta na Messengerze — bez sztywnych pakietów.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" data-call-cta="full" href="/#kontakt">Zadzwoń</a>
-          <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
+        <div class="ctas">
+          <a class="btn primary" data-call-cta="full" href="/#kontakt">Zadzwoń</a>
+          <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
         </div>
       </div>
     </section>
 
-    <section class="results">
+    <section class="res band">
       <div class="wrap">
-        <div class="section-head">
+        <div class="sh">
           <h2>Efekt czyszczenia w hali</h2>
           <p>To samo stanowisko w hali: dokładne czyszczenie, także przy mocno zabrudzonym wnętrzu.</p>
         </div>
-        <article class="ba-card">
-          <div class="ba-pair">
-            <figure class="ba-shot">
-              <img src="/img/bagaznik-przed.webp" alt="Brudna podłoga bagażnika przed czyszczeniem" width="754" height="565" loading="lazy" decoding="async" />
-              <figcaption>Przed</figcaption>
-            </figure>
-            <figure class="ba-shot">
-              <img src="/img/bagaznik-po.webp" alt="Czysta podłoga bagażnika po czyszczeniu" width="752" height="565" loading="lazy" decoding="async" />
-              <figcaption>Po</figcaption>
-            </figure>
-          </div>
-        </article>
-        <div class="cta-row">
-          <a class="btn btn-primary" data-call-cta="link" href="/#kontakt">Chcesz taki efekt? Zadzwoń</a>
-          <a class="btn btn-secondary" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Więcej realizacji na Facebooku</a>
+        <div class="ba">
+          <figure>
+            <img src="/img/bagaznik-przed.webp" alt="Brudna podłoga bagażnika przed czyszczeniem" width="754" height="565" loading="lazy" decoding="async" />
+            <figcaption>Przed</figcaption>
+          </figure>
+          <figure>
+            <img src="/img/bagaznik-po.webp" alt="Czysta podłoga bagażnika po czyszczeniu" width="752" height="565" loading="lazy" decoding="async" />
+            <figcaption>Po</figcaption>
+          </figure>
+        </div>
+        <div class="ctas">
+          <a class="btn primary" data-call-cta="link" href="/#kontakt">Chcesz taki efekt? Zadzwoń</a>
+          <a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Więcej realizacji na Facebooku</a>
         </div>
       </div>
     </section>
 
-    <section class="reviews">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Opinie</h2>
-        </div>
-        <div class="review-grid">
-          <blockquote>
-            <p>„Polecam! Widać, że sercem wykonywana praca i pasją.”</p>
-            <footer>
-              Opinia na Facebooku ·
-              <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Gladiator Garage</a>
-            </footer>
-          </blockquote>
-          <div class="review-meta">
-            <strong>100% poleceń</strong>
-            <p>8 opinii na Facebooku</p>
-            <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Zobacz opinie na Facebooku</a>
-          </div>
-        </div>
+    <section class="sec">
+      <div class="wrap review">
+        <blockquote>„Polecam! Widać, że sercem wykonywana praca i pasją.”</blockquote>
+        <p>100% poleceń · 8 opinii na Facebooku · <a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Zobacz opinie na Facebooku</a></p>
       </div>
     </section>
 
-    <section class="hall">
-      <div class="wrap pickup-hall">
-        <article>
+    <section class="sec band">
+      <div class="wrap two">
+        <div>
           <h2>Odbiór auta</h2>
           <p>W Łomży, Piątnicy, Jeziorku i najbliższych okolicach odbieramy auto spod domu i odstawiamy je z powrotem. Z Nowogrodu, Zbójnej, Zambrowa, Kolna, Ostrołęki i Białegostoku klienci przyjeżdżają na Towarową 37.</p>
-        </article>
-        <article>
+        </div>
+        <div>
           <h2>Ogrzewana hala</h2>
           <p>Myjemy, suszymy wnętrze i zabezpieczamy lakier woskiem Collinite przez cały rok. Zimą sól i błoto pośniegowe nie muszą czekać do wiosny, a tapicerka schnie w ciepłym pomieszczeniu.</p>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section class="faq">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Pytania przed telefonem</h2>
-        </div>
+    <section class="sec">
+      <div class="wrap two">
+        <h2>Pytania przed telefonem</h2>
+        <div class="faq">
         <details open>
           <summary>Czym różni się mycie ręczne od myjni automatycznej?</summary>
           <p>Myjemy auto ręcznie i osuszamy je po myciu. Dzięki temu łatwiej domyć felgi, wnęki i miejsca narażone na sól.</p>
@@ -250,51 +227,52 @@
           <summary>Jak wygląda wycena mycia?</summary>
           <p>Cena zależy od wielkości auta i stopnia zabrudzenia. Szybką wycenę podajemy telefonicznie albo po zdjęciu auta na Messengerze.</p>
         </details>
+        </div>
       </div>
     </section>
 
-    <section class="contact" id="kontakt">
-      <div class="wrap contact-grid">
+    <section class="sec contact" id="kontakt">
+      <div class="wrap two">
         <div>
           <h2>Kontakt i dojazd</h2>
-          <a class="phone-xl" data-call-cta="number" href="/#kontakt">Zadzwoń</a>
+          <a class="phone" data-call-cta="number" href="/#kontakt">Zadzwoń</a>
           <address>Towarowa 37, 18-400 Łomża</address>
-          <p class="muted">Odbiór spod domu: Łomża, Piątnica, Jeziorko i najbliższe okolice. Dojazd: Nowogród, Zbójna, Zambrów, Kolno, Ostrołęka, Białystok.</p>
-          <a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Towarowa+37%2C+18-400+%C5%81om%C5%BCa" target="_blank" rel="noopener noreferrer">Wyznacz trasę w Google Maps</a>
+          <p>Odbiór spod domu: Łomża, Piątnica, Jeziorko i najbliższe okolice. Dojazd: Nowogród, Zbójna, Zambrów, Kolno, Ostrołęka, Białystok.</p>
+          <p><a class="u" href="https://www.google.com/maps/search/?api=1&query=Towarowa+37%2C+18-400+%C5%81om%C5%BCa" target="_blank" rel="noopener noreferrer">Wyznacz trasę w Google Maps</a></p>
         </div>
         <div>
-          <p class="muted">Najszybciej umówisz termin telefonicznie. Na Messengerze możesz od razu wysłać zdjęcie auta do wyceny.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" data-call-cta="full" href="/#kontakt">Zadzwoń</a>
-            <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
+          <p>Najszybciej umówisz termin telefonicznie. Na Messengerze możesz od razu wysłać zdjęcie auta do wyceny.</p>
+          <div class="ctas">
+            <a class="btn primary" data-call-cta="full" href="/#kontakt">Zadzwoń</a>
+            <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz na Messengerze</a>
           </div>
-          <p class="note"><a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Strona na Facebooku</a>, gdy Messenger nie otworzy się w przeglądarce.</p>
+          <p class="note"><a class="u" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Strona na Facebooku</a>, gdy Messenger nie otworzy się w przeglądarce.</p>
         </div>
       </div>
     </section>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-grid">
+    <div class="wrap foot">
       <div>
-        <p class="footer-brand">Gladiator Garage</p>
-        <p class="footer-meta">Towarowa 37, 18-400 Łomża</p>
-        <p class="footer-meta"><a data-call-cta="number" href="/#kontakt">Zadzwoń</a></p>
+        <strong>Gladiator Garage</strong>
+        <p>Towarowa 37, 18-400 Łomża</p>
+        <p><a data-call-cta="number" href="/#kontakt">Zadzwoń</a></p>
       </div>
-      <nav class="footer-links" aria-label="Usługi">
+      <nav aria-label="Usługi">
         <a href="/">Strona główna</a>
         <a href="/pranie-tapicerki-lomza/">Pranie tapicerki</a>
         <a href="/polerowanie-lakieru-lomza/">Polerowanie lakieru</a>
         <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Auto do sprzedaży</a>
         <a href="/auto-detailing-lomza/">Detailing i motocykle</a>
       </nav>
-      <div class="footer-social">
+      <nav aria-label="Social">
         <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Facebook</a>
         <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer">Instagram</a>
-      </div>
+      </nav>
     </div>
   </footer>
   <div class="callbar" role="region" aria-label="Szybki kontakt">
-    <a class="btn btn-primary callbar-call" data-call-cta="bar" href="/#kontakt">
+    <a class="btn primary callbar-call" data-call-cta="bar" href="/#kontakt">
       <span class="bar-main">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z" />
@@ -303,7 +281,7 @@
       </span>
       <span data-phone></span>
     </a>
-    <a class="btn btn-secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz</a>
+    <a class="btn secondary" href="https://m.me/61590533757569" target="_blank" rel="noopener noreferrer">Napisz</a>
   </div>
   <script src="/contact-guard.js" defer></script>
 </body>
