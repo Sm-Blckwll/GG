@@ -1,708 +1,391 @@
 <!DOCTYPE html>
-<html lang="pl" data-theme="dark">
-
+<html lang="pl">
 <head>
   <meta charset="UTF-8" />
-  <!-- Apple Touch Icon -->
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-  <!-- Android Chrome Icons -->
-  <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512x512.png">
-
-  <!-- Standard Favicons -->
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-  <link rel="shortcut icon" href="favicon.ico">
-
-  <!-- Web App Manifest -->
-  <link rel="manifest" href="site.webmanifest">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gladiator Garage</title>
-  <meta name="description" content="Profesjonalny detailing samochodowy. Korekta lakieru, powłoka ceramiczna, renowacja wnętrza. Łomża." />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Myjnia ręczna i auto detailing Łomża | Gladiator Garage</title>
+  <meta name="description" content="Myjnia samochodowa i myjnia ręczna w Łomży oraz auto detailing. Mycie ręczne, pranie tapicerki, polerowanie One-Step. Zadzwoń do Gladiator Garage przy Towarowej 37." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://gladiator-garage.com/" />
 
-  <style type="text/tailwindcss">
-    @theme {
-      --font-display: 'Clash Display', 'Arial Black', sans-serif;
-      --font-body:    'Satoshi', 'Inter', sans-serif;
-    }
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:site_name" content="Gladiator Garage" />
+  <meta property="og:title" content="Myjnia ręczna i auto detailing Łomża | Gladiator Garage" />
+  <meta property="og:description" content="Myjnia samochodowa Łomża: mycie ręczne, czyszczenie wnętrza i detailing. Ogrzewana hala, odbiór auta spod domu." />
+  <meta property="og:url" content="https://gladiator-garage.com/" />
+  <meta property="og:image" content="https://gladiator-garage.com/hero.jpg" />
+  <meta property="og:image:alt" content="Mycie i pielęgnacja lakieru w Gladiator Garage w Łomży" />
 
-    :root, [data-theme="light"] {
-      --bg:     #e8e4de;
-      --layer:  #ddd8d0;
-      --line:   rgba(20,16,10,0.14);
-      --copy:   #130f0a;
-      --muted:  #5a5248;
-      --faint:  #8a8278;
-      --red:    #c0392b;
-      --red-hi: #e74c3c;
-    }
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Myjnia ręczna i auto detailing Łomża | Gladiator Garage" />
+  <meta name="twitter:description" content="Myjnia samochodowa i auto detailing w Łomży. Zadzwoń i umów mycie ręczne albo detailing." />
+  <meta name="twitter:image" content="https://gladiator-garage.com/hero.jpg" />
 
-    [data-theme="dark"] {
-      --bg:     #0a0a0b;
-      --layer:  #111113;
-      --line:   rgba(255,255,255,0.08);
-      --copy:   #e8e4de;
-      --muted:  #7a756e;
-      --faint:  #45423e;
-      --red:    #c0392b;
-      --red-hi: #e74c3c;
-    }
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=clash-display@600,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
 
-    html  { scroll-behavior:smooth; scroll-padding-top:4.5rem; }
-    body  { font-family:var(--font-body); background:var(--bg); color:var(--copy); overflow-x: hidden; }
-
-    .display  { font-family:var(--font-display); letter-spacing:-0.02em; }
-    .red      { color:var(--red); }
-    .muted    { color:var(--muted); }
-    .faint    { color:var(--faint); }
-    .bg-layer { background:var(--layer); }
-    .div      { border-color:var(--line); }
-
-    .glass {
-      backdrop-filter:blur(20px) saturate(140%);
-      background:color-mix(in oklab, var(--bg) 80%, transparent);
-    }
-
-    .btn-primary {
-      background:var(--red);
-      color:#fff;
-      transition:background 160ms ease;
-    }
-    .btn-primary:hover { background:var(--red-hi); }
-
-    .btn-ghost {
-      border:1px solid var(--line);
-      color:var(--copy);
-      transition:background 160ms ease, border-color 160ms ease;
-    }
-    .btn-ghost:hover { background:rgba(255,255,255,0.05); }
-
-    /* ── Before/After Slider ─────────────────────────── */
-    .ba-wrap {
-      position: relative;
-      overflow: hidden;
-      user-select: none;
-      -webkit-user-select: none;
-      touch-action: none;
-      cursor: ew-resize;
-    }
-    .ba-img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-      display: block;
-    }
-    .ba-img-after {
-      clip-path: inset(0 50% 0 0);
-    }
-    .ba-handle {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: 50%;
-      width: 2px;
-      background: rgba(255,255,255,0.9);
-      transform: translateX(-50%);
-      pointer-events: none;
-      z-index: 10;
-      box-shadow: 0 0 8px rgba(0,0,0,0.6);
-    }
-    .ba-knob {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 16px rgba(0,0,0,0.5);
-      color: #111;
-    }
-    .ba-label {
-      position: absolute;
-      bottom: 14px;
-      font-size: 0.6rem;
-      text-transform: uppercase;
-      letter-spacing: 0.24em;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 3px;
-      background: rgba(0,0,0,0.6);
-      color: #fff;
-      pointer-events: none;
-      z-index: 5;
-    }
-    .ba-label-before { left: 14px; }
-    .ba-label-after  { right: 14px; }
-
-    /* scroll fade */
-    @supports (animation-timeline: scroll()) {
-      .fade {
-        opacity: 0;
-        animation: fadein linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 60%;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["AutoWash", "AutoRepair"],
+        "@id": "https://gladiator-garage.com/#business",
+        "name": "Gladiator Garage",
+        "url": "https://gladiator-garage.com/",
+        "image": [
+          "https://gladiator-garage.com/hero.jpg",
+          "https://gladiator-garage.com/logo-gg.jpg"
+        ],
+        "logo": "https://gladiator-garage.com/logo-gg.jpg",
+        "description": "Myjnia ręczna i auto detailing w Łomży: mycie ręczne i osuszanie, czyszczenie wnętrza, pranie tapicerki, polerowanie One-Step, wosk Collinite, przygotowanie auta do sprzedaży i czyszczenie motocykli.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Towarowa 37",
+          "postalCode": "18-400",
+          "addressLocality": "Łomża",
+          "addressCountry": "PL"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Łomża" },
+          { "@type": "City", "name": "Jeziorko" },
+          { "@type": "City", "name": "Nowogród" },
+          { "@type": "City", "name": "Zbójna" },
+          { "@type": "City", "name": "Zambrów" },
+          { "@type": "City", "name": "Kolno" },
+          { "@type": "City", "name": "Ostrołęka" },
+          { "@type": "City", "name": "Białystok" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/p/Gladiator-Garage-61590533757569/",
+          "https://www.instagram.com/gladiator_garage_99/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://gladiator-garage.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Jak umówić mycie albo detailing w Gladiator Garage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Najszybciej zadzwonić. Można też napisać na Facebooku Gladiator Garage. Studio jest przy Towarowej 37 w Łomży."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy myjecie auta zimą?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak. Prace wykonujemy w ogrzewanej hali, więc mycie ręczne i detailing są możliwe także zimą, gdy na drogach jest sól i błoto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy odbieracie auto spod domu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak. Oferujemy odbiór i odstawienie auta spod domu w Łomży i okolicy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jakie usługi wykonujecie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mycie ręczne i osuszanie, dokładne czyszczenie wnętrza, pranie tapicerki i foteli, polerowanie lakieru One-Step, zabezpieczenie lakieru woskiem Collinite i Quick Detailerem, przygotowanie auta do sprzedaży oraz czyszczenie motocykli."
+            }
+          }
+        ]
       }
-    }
-    @supports not (animation-timeline: scroll()) {
-      .fade { opacity: 1; }
-    }
-    @keyframes fadein { to { opacity: 1; } }
-
-    [data-theme="dark"]  .icon-sun  { display:block; }
-    [data-theme="dark"]  .icon-moon { display:none; }
-    [data-theme="light"] .icon-sun  { display:none; }
-    [data-theme="light"] .icon-moon { display:block; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .fade { opacity:1!important; animation:none!important; }
-    }
-
-    /* Mobile Menu Utilities */
-    #mobile-menu {
-      transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
-      transform: translateY(-100%);
-      opacity: 0;
-      pointer-events: none;
-    }
-    #mobile-menu.open {
-      transform: translateY(0);
-      opacity: 1;
-      pointer-events: auto;
-    }
-  </style>
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <a class="skip" href="#main">Przejdź do treści</a>
 
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:px-4 focus:py-2 focus:bg-white focus:text-black text-sm">Przejdź do treści</a>
-
-  <!-- ── NAV ──────────────────────────────────────────────────────── -->
-  <header class="fixed inset-x-0 top-0 z-50 border-b div glass">
-    <div class="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between px-5 lg:px-8">
-
-      <a href="#top" aria-label="Strona główna Gladiator Garage" class="flex items-center gap-3 relative z-50">
-        <img src="logo-gg.jpg" alt="Gladiator Garage Logo" style="width: 44px; height: 44px; border-radius: 50%; object-fit: cover;">
-        <span class="display text-sm tracking-[0.18em] uppercase hidden sm:block" style="color:var(--copy)">Gladiator Garage</span>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Gladiator Garage — strona główna">
+        <img src="/logo-gg.jpg" alt="Logo Gladiator Garage" width="42" height="42" />
+        <span>Gladiator Garage</span>
       </a>
-
-      <!-- Desktop Nav -->
-      <nav aria-label="Główna nawigacja" class="hidden gap-8 md:flex">
-        <a href="#services" class="text-sm muted hover:text-[var(--copy)] transition-colors">Usługi</a>
-        <a href="#results" class="text-sm muted hover:text-[var(--copy)] transition-colors">Realizacje</a>
-        <a href="#process" class="text-sm muted hover:text-[var(--copy)] transition-colors">Proces</a>
-        <a href="#pricing" class="text-sm muted hover:text-[var(--copy)] transition-colors">Cennik</a>
-        <a href="#contact" class="text-sm muted hover:text-[var(--copy)] transition-colors">Kontakt</a>
+      <nav class="nav-links" aria-label="Główna nawigacja">
+        <a href="#uslugi">Usługi</a>
+        <a href="#realizacje">Realizacje</a>
+        <a href="#lokalizacja">Lokalizacja</a>
+        <a href="#faq">Pytania</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
-
-      <!-- Action Buttons -->
-      <div class="flex items-center gap-2 sm:gap-3 relative z-50">
-        <button data-theme-toggle type="button" aria-label="Przełącz tryb kolorów" class="flex h-9 w-9 items-center justify-center rounded border div hover:bg-white/5 transition-colors">
-          <svg class="icon-sun h-[17px] w-[17px]" style="color:var(--copy)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-          </svg>
-          <svg class="icon-moon h-[17px] w-[17px]" style="color:var(--copy)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-            <path d="M21 12.8A9 9 0 1 1 11.2 3a7.2 7.2 0 0 0 9.8 9.8Z" />
-          </svg>
-        </button>
-        <a href="#contact" class="hidden md:inline-flex items-center justify-center rounded px-5 h-9 text-sm font-semibold btn-primary">Zarezerwuj</a>
-        
-        <!-- Mobile Menu Toggle -->
-        <button id="mobile-menu-btn" type="button" aria-label="Menu" class="md:hidden flex h-9 w-9 items-center justify-center rounded border div hover:bg-white/5 transition-colors">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
+      <div class="nav-actions">
+        <a class="btn btn-primary header-cta" data-call-cta="full" href="#kontakt">Zadzwoń</a>
+        <button class="menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Otwórz menu">☰</button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Menu Overlay -->
-  <div id="mobile-menu" class="fixed inset-0 z-40 bg-[var(--bg)] glass pt-[4.25rem] md:hidden">
-    <nav class="flex flex-col px-5 py-8 gap-6 border-b div">
-      <a href="#services" class="mobile-link text-xl font-medium tracking-wide">Usługi</a>
-      <a href="#results" class="mobile-link text-xl font-medium tracking-wide">Realizacje</a>
-      <a href="#process" class="mobile-link text-xl font-medium tracking-wide">Proces</a>
-      <a href="#pricing" class="mobile-link text-xl font-medium tracking-wide">Cennik</a>
-      <a href="#contact" class="mobile-link text-xl font-medium tracking-wide">Kontakt</a>
-      <a href="#contact" class="mobile-link mt-4 inline-flex items-center justify-center rounded px-5 h-12 text-sm font-semibold btn-primary w-full">Zarezerwuj</a>
+  <div id="mobile-menu" hidden>
+    <nav aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#realizacje">Realizacje</a>
+      <a href="#lokalizacja">Lokalizacja</a>
+      <a href="#faq">Pytania</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-primary" data-call-cta="full" href="#kontakt" style="margin-top:1rem;border:0;">Zadzwoń</a>
     </nav>
   </div>
 
-
   <main id="main">
-    <!-- HERO ──────────────────────────────────────────────────────── -->
-    <section id="top" class="relative overflow-hidden" style="min-height:92svh; display:flex; flex-direction:column; justify-content:flex-end;">
-      <!-- Full-bleed studio background -->
-      <div class="absolute inset-0">
-        <img src="hero.jpg" alt="Profesjonalne studio detailingu z oświetleniem" width="1080" height="1350" loading="eager" decoding="async" class="w-full h-full object-cover object-center" />
-        <div class="absolute inset-0" style="background:linear-gradient(to top, var(--bg) 0%, rgba(0,0,0,0.6) 40%, rgba(0,0,0,0.2) 100%)"></div>
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="/hero.jpg" alt="Pielęgnacja lakieru w ogrzewanej hali Gladiator Garage w Łomży" width="2400" height="1600" fetchpriority="high" decoding="async" />
       </div>
-
-      <!-- Hero copy over image -->
-      <div class="relative mx-auto w-full max-w-7xl px-5 pb-16 pt-28 lg:px-8 lg:pb-20">
-        <p class="fade text-xs sm:text-sm uppercase tracking-[0.42em] mb-5" style="color:var(--red)">
-          Profesjonalny detailing samochodowy · Łomża
-        </p>
-        <!-- Headline optimized for line length and visual weight -->
-        <h1 class="fade display text-4xl sm:text-5xl lg:text-6xl max-w-3xl leading-[1.1] break-words" style="color:#fff;">
-          Profesjonalny detailing Twojego samochodu.
-        </h1>
-        <div class="fade mt-8 flex flex-col gap-3 sm:flex-row">
-          <a href="#pricing" class="inline-flex items-center justify-center rounded px-7 h-12 text-sm font-bold tracking-wide btn-primary w-full sm:w-auto">Zobacz pakiety</a>
-          <a href="#results" class="inline-flex items-center justify-center rounded px-7 h-12 text-sm font-semibold btn-ghost w-full sm:w-auto">Zobacz realizacje</a>
+      <div class="wrap hero-copy">
+        <p class="eyebrow">Myjnia ręczna · Auto detailing · Łomża</p>
+        <h1 class="display">Myjnia ręczna i auto detailing w Łomży.</h1>
+        <p class="lead">Myjnia samochodowa przy Towarowej 37: mycie ręczne auta, czyszczenie wnętrza i detailing. Ogrzewana hala, także zimą. Zadzwoń i umów termin.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-call-cta="full" href="#kontakt">Zadzwoń</a>
+          <a class="btn btn-ghost" href="#uslugi">Zobacz usługi</a>
         </div>
+        <div class="facts">
+          <div><strong>Hala</strong><span>Cały rok</span></div>
+          <div><strong>Odbiór</strong><span>Spod domu</span></div>
+          <div><strong>100%</strong><span>Poleceń FB</span></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="fade mt-12 border-t pt-8 flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-16 max-w-2xl" style="border-color:rgba(255,255,255,0.15)">
-          <div>
-            <p class="text-3xl font-black" style="color:#fff; font-variant-numeric:tabular-nums">24h</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.2em]" style="color:rgba(255,255,255,0.45)">Czas realizacji</p>
+    <section id="uslugi">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Usługi</p>
+          <h2 class="display">Myjnia samochodowa i detailing</h2>
+          <p class="muted">W Łomży robimy mycie ręczne, wnętrze i pielęgnację lakieru. Wybierz usługę albo zadzwoń — dobierzemy zakres do stanu auta.</p>
+        </div>
+        <div class="service-list">
+          <article class="service">
+            <h3>Mycie ręczne i osuszanie</h3>
+            <p class="muted">Mycie ręczne auta w Łomży z dokładnym osuszaniem. <a class="more" href="/myjnia-reczna-lomza/">Myjnia ręczna Łomża</a></p>
+          </article>
+          <article class="service">
+            <h3>Czyszczenie wnętrza</h3>
+            <p class="muted">Dokładne czyszczenie wnętrza auta, także przy codziennym użytkowaniu. <a class="more" href="/pranie-tapicerki-lomza/">Czyszczenie wnętrza Łomża</a></p>
+          </article>
+          <article class="service">
+            <h3>Pranie tapicerki i foteli</h3>
+            <p class="muted">Pranie tapicerki samochodowej i foteli, gdy wnętrze wymaga głębszego odświeżenia. <a class="more" href="/pranie-tapicerki-lomza/">Pranie tapicerki Łomża</a></p>
+          </article>
+          <article class="service">
+            <h3>Polerowanie lakieru One-Step</h3>
+            <p class="muted">Polerowanie one step przywraca połysk lakieru bez zbędnych etapów. <a class="more" href="/polerowanie-lakieru-lomza/">Polerowanie lakieru Łomża</a></p>
+          </article>
+          <article class="service">
+            <h3>Wosk Collinite i Quick Detailer</h3>
+            <p class="muted">Zabezpieczenie lakieru woskiem Collinite i Quick Detailerem po myciu albo polerowaniu. <a class="more" href="/polerowanie-lakieru-lomza/">Woskowanie auta Łomża</a></p>
+          </article>
+          <article class="service">
+            <h3>Przygotowanie auta do sprzedaży</h3>
+            <p class="muted">Odświeżenie auta przed sprzedażą: mycie, wnętrze i lakier w jednym zakresie. <a class="more" href="/przygotowanie-auta-do-sprzedazy-lomza/">Przygotowanie auta do sprzedaży Łomża</a></p>
+          </article>
+          <article class="service">
+            <h3>Czyszczenie motocykli</h3>
+            <p class="muted">Mycie i czyszczenie motocykli w tej samej ogrzewanej hali. <a class="more" href="/auto-detailing-lomza/">Auto detailing Łomża</a></p>
+          </article>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" data-call-cta="full" href="#kontakt">Zadzwoń</a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Napisz na Facebooku</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Dlaczego my</p>
+          <h2 class="display">Hala, odbiór i polecenia</h2>
+        </div>
+        <div class="usp-grid">
+          <article class="usp">
+            <h3>Ogrzewana hala</h3>
+            <p class="muted">Myjemy i czyścimy auta przez cały rok, także zimą, gdy na drogach jest sól i błoto pośniegowe.</p>
+          </article>
+          <article class="usp">
+            <h3>Odbiór spod domu</h3>
+            <p class="muted">Odbieramy i odstawiamy auto w Łomży i okolicy, jeśli nie możesz podjechać na Towarową 37.</p>
+          </article>
+          <article class="usp">
+            <h3>100% poleceń na Facebooku</h3>
+            <p class="muted">Na Facebooku Gladiator Garage ma 100% poleceń przy 8 opiniach.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="results" id="realizacje">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Realizacje</p>
+          <h2 class="display">Przed i po</h2>
+          <p class="muted">Przeciągnij suwak, żeby porównać stan przed i po. Zdjęcia pochodzą z pojazdów obsłużonych w hali.</p>
+        </div>
+        <div class="ba-grid">
+          <div class="ba-wrap" data-ba>
+            <img class="ba-img" src="/2.png" alt="Brudna podłoga bagażnika przed czyszczeniem" width="754" height="565" loading="lazy" decoding="async" />
+            <img class="ba-img ba-img-after" src="/1.png" alt="Czysta podłoga bagażnika po czyszczeniu wnętrza" width="752" height="565" loading="lazy" decoding="async" />
+            <div class="ba-handle"><div class="ba-knob" aria-hidden="true">↔</div></div>
+            <span class="ba-label ba-label-before">Przed</span>
+            <span class="ba-label ba-label-after">Po</span>
           </div>
-          <div>
-            <p class="text-3xl font-black" style="color:#fff">5 lat</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.2em]" style="color:rgba(255,255,255,0.45)">Żywotność powłoki</p>
+          <div class="ba-wrap" data-ba>
+            <img class="ba-img" src="/4.png" alt="Uszkodzony i zabrudzony zderzak przed pracami" width="860" height="1014" loading="lazy" decoding="async" />
+            <img class="ba-img ba-img-after" src="/3.png" alt="Tył białego auta po umyciu i odświeżeniu" width="854" height="1018" loading="lazy" decoding="async" />
+            <div class="ba-handle"><div class="ba-knob" aria-hidden="true">↔</div></div>
+            <span class="ba-label ba-label-before">Przed</span>
+            <span class="ba-label ba-label-after">Po</span>
           </div>
-          <div>
-            <p class="text-3xl font-black" style="color:#fff">Gratis</p>
-            <p class="mt-1 text-xs uppercase tracking-[0.2em]" style="color:rgba(255,255,255,0.45)">Odbiór</p>
+          <div class="ba-wrap" data-ba>
+            <img class="ba-img" src="/b.png" alt="Zmatowiały reflektor przed polerowaniem" width="643" height="794" loading="lazy" decoding="async" />
+            <img class="ba-img ba-img-after" src="/a.png" alt="Przezroczysty reflektor po polerowaniu" width="641" height="792" loading="lazy" decoding="async" />
+            <div class="ba-handle"><div class="ba-knob" aria-hidden="true">↔</div></div>
+            <span class="ba-label ba-label-before">Przed</span>
+            <span class="ba-label ba-label-after">Po</span>
+          </div>
+          <div class="ba-wrap" data-ba>
+            <img class="ba-img" src="/d.png" alt="Zabrudzony próg drzwi przed czyszczeniem wnętrza" width="711" height="859" loading="lazy" decoding="async" />
+            <img class="ba-img ba-img-after" src="/c.png" alt="Czysty próg drzwi po detailingu wnętrza" width="711" height="861" loading="lazy" decoding="async" />
+            <div class="ba-handle"><div class="ba-knob" aria-hidden="true">↔</div></div>
+            <span class="ba-label ba-label-before">Przed</span>
+            <span class="ba-label ba-label-after">Po</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES ──────────────────────────────────────────────────── -->
-    <section id="services" class="border-t div py-16 lg:py-32">
-      <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="fade grid gap-10 lg:gap-12 lg:grid-cols-[220px_1fr]">
-          <div>
-            <p class="text-xs uppercase tracking-[0.38em] red">Usługi</p>
-            <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl leading-[0.95] break-words">Co<br>robimy</h2>
-          </div>
-          <div>
-            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-              <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors break-words">Korekta lakieru</h3>
-              <p class="text-sm leading-6 muted">Polerowanie jedno- i wieloetapowe. Usuwanie rys hologramowych, zamgleń i utlenień w świetle inspekcyjnym z kontrolą połysku miernikiem.</p>
-            </div>
-            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-              <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors break-words">Powłoka ceramiczna</h3>
-              <p class="text-sm leading-6 muted">Hydrofilna ochrona lakieru, felg, szyb i plastików. Opcje na 2, 3 i 5 lat. Nakładana wyłącznie po pełnej dekontaminacji.</p>
-            </div>
-            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-              <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors break-words">Renowacja wnętrza</h3>
-              <p class="text-sm leading-6 muted">Głębokie odkurzanie, dezynfekcja parą, pielęgnacja skóry, ekstrakcja tapicerki i renowacja plastików. Większość wnętrz wraca do standardu salonowego w jednej sesji.</p>
-            </div>
-            <div class="fade border-b div py-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-              <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors break-words">Plany serwisowe</h3>
-              <p class="text-sm leading-6 muted">Wizyty miesięczne i sezonowe dla pojazdów z powłoką. Odnawianie ochrony bez konieczności ponownej korekty lakieru.</p>
-            </div>
-            <div class="fade pt-6 grid sm:grid-cols-[1.6fr_2fr] gap-2 items-baseline group cursor-default">
-              <h3 class="text-base font-bold uppercase tracking-[0.08em] group-hover:text-[var(--red)] transition-colors break-words">Odbiór concierge</h3>
-              <p class="text-sm leading-6 muted">Odbieramy i dowozimy pojazd na terenie Łomży. Rejestracja kluczy, zdjęcia stanu pojazdu i pełny protokół zdawczo-odbiorczy w cenie.</p>
-            </div>
-          </div>
+    <section class="location" id="lokalizacja">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Lokalizacja i obszar działania</p>
+          <h2 class="display">Towarowa 37, 18-400 Łomża</h2>
+          <p class="muted">Myjnia ręczna i auto detailing w Łomży. Dojeżdżamy też po auta z okolicznych miejscowości i odstawiamy je z powrotem pod dom.</p>
+        </div>
+        <ul class="area-list">
+          <li>Łomża</li>
+          <li>Jeziorko</li>
+          <li>Nowogród</li>
+          <li>Zbójna</li>
+          <li>Zambrów</li>
+          <li>Kolno</li>
+          <li>Ostrołęka</li>
+          <li>Białystok</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Towarowa+37%2C+18-400+%C5%81om%C5%BCa" target="_blank" rel="noopener noreferrer">Wyznacz trasę</a>
+          <a class="btn btn-ghost" data-call-cta="full" href="#kontakt">Zadzwoń</a>
         </div>
       </div>
     </section>
 
-    <!-- BEFORE / AFTER ────────────────────────────────────────────── -->
-    <section id="results" class="bg-layer border-t div py-16 lg:py-32">
-      <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="fade mb-10 lg:mb-12">
-          <p class="text-xs uppercase tracking-[0.38em] red">Realizacje</p>
-          <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl leading-[0.95] break-words">Praca mówi sama za siebie.</h2>
-          <p class="mt-4 text-sm leading-6 muted max-w-lg">Przeciągnij suwak, aby porównać stan przed i po. Każdy wynik pochodzi z prawdziwego pojazdu obsłużonego w naszym studiu.</p>
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Pytania</p>
+          <h2 class="display">Zanim przyjedziesz</h2>
         </div>
+        <details open>
+          <summary>Jak umówić mycie albo detailing?</summary>
+          <p>Zadzwoń — to najszybsza droga. Możesz też napisać na Facebooku. Studio jest przy Towarowej 37 w Łomży.</p>
+        </details>
+        <details>
+          <summary>Czy myjecie auta zimą?</summary>
+          <p>Tak. Prace są w ogrzewanej hali, więc mycie ręczne i detailing da się zrobić także przy soli i błocie na drogach.</p>
+        </details>
+        <details>
+          <summary>Czy odbieracie auto spod domu?</summary>
+          <p>Tak. Odbieramy i odstawiamy auto w Łomży i okolicy.</p>
+        </details>
+        <details>
+          <summary>Jakie usługi wykonujecie?</summary>
+          <p>Mycie ręczne i osuszanie, czyszczenie wnętrza, pranie tapicerki i foteli, polerowanie One-Step, wosk Collinite i Quick Detailer, przygotowanie auta do sprzedaży oraz czyszczenie motocykli.</p>
+        </details>
+      </div>
+    </section>
 
-        <div class="fade grid gap-6 lg:grid-cols-2 mb-6">
-          <div>
-            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="1">
-              <img class="ba-img ba-img-before" src="1.png" alt="" width="1200" height="1600" loading="lazy" decoding="async" />
-              <img class="ba-img ba-img-after" src="2.png" alt="" width="1080" height="720" loading="lazy" decoding="async" />
-              <div class="ba-handle"><div class="ba-knob"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5" /></svg></div></div>
-              <span class="ba-label ba-label-before">Przed</span>
-              <span class="ba-label ba-label-after">Po</span>
-            </div>
-          </div>
-          <div>
-            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="2">
-              <img class="ba-img ba-img-before" src="3.png" alt="Grey car hood with visible swirl marks and scratches before correction" width="2048" height="2048" loading="lazy" decoding="async" />
-              <img class="ba-img ba-img-after" src="4.png" alt="Polished black car hood being buffed showing high gloss finish" width="800" height="534" loading="lazy" decoding="async" />
-              <div class="ba-handle"><div class="ba-knob"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5" /></svg></div></div>
-              <span class="ba-label ba-label-before">Przed</span>
-              <span class="ba-label ba-label-after">Po</span>
-            </div>
+    <section id="kontakt">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2 class="display">Zadzwoń i umów termin</h2>
+          <p class="muted">Telefon to najszybszy kontakt. Facebook zostaje jako druga opcja, e-mail pokazujemy po kliknięciu.</p>
+          <ul class="contact-list">
+            <li>Telefon: <a data-call-cta="number" href="#kontakt">Zadzwoń</a></li>
+            <li>Adres: Towarowa 37, 18-400 Łomża</li>
+            <li>Godziny: pon. – sob. · 08:00–18:00</li>
+            <li><a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Napisz na Facebooku</a> · <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><button type="button" data-email-cta>Pokaż e-mail</button></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-primary" data-call-cta="full" href="#kontakt">Zadzwoń</a>
+            <a class="btn btn-ghost" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Napisz na Facebooku</a>
           </div>
         </div>
-
-        <div class="fade grid gap-6 lg:grid-cols-2">
-          <div>
-            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="3">
-              <img class="ba-img ba-img-before" src="a.png" alt="" width="1200" height="1600" loading="lazy" decoding="async" />
-              <img class="ba-img ba-img-after" src="b.png" alt="" width="1080" height="720" loading="lazy" decoding="async" />
-              <div class="ba-handle"><div class="ba-knob"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5" /></svg></div></div>
-              <span class="ba-label ba-label-before">Przed</span>
-              <span class="ba-label ba-label-after">Po</span>
-            </div>
-          </div>
-          <div>
-            <div class="ba-wrap rounded overflow-hidden" style="aspect-ratio:4/3;" data-ba="4">
-              <img class="ba-img ba-img-before" src="c.png" alt="Grey car hood with visible swirl marks and scratches before correction" width="2048" height="2048" loading="lazy" decoding="async" />
-              <img class="ba-img ba-img-after" src="d.png" alt="Polished black car hood being buffed showing high gloss finish" width="800" height="534" loading="lazy" decoding="async" />
-              <div class="ba-handle"><div class="ba-knob"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 8l5 5M16 3l5 5-5 5" /></svg></div></div>
-              <span class="ba-label ba-label-before">Przed</span>
-              <span class="ba-label ba-label-after">Po</span>
-            </div>
+        <div class="quote-card">
+          <h2 class="display">Podstrony usług</h2>
+          <p class="muted">Szczegóły mycia, wnętrza, lakieru i przygotowania auta do sprzedaży.</p>
+          <div class="link-grid">
+            <a class="link-card" href="/myjnia-reczna-lomza/"><h3>Myjnia ręczna Łomża</h3><p class="muted">Mycie ręczne i osuszanie</p></a>
+            <a class="link-card" href="/pranie-tapicerki-lomza/"><h3>Pranie tapicerki Łomża</h3><p class="muted">Wnętrze, tapicerka i fotele</p></a>
+            <a class="link-card" href="/polerowanie-lakieru-lomza/"><h3>Polerowanie lakieru Łomża</h3><p class="muted">One-Step i wosk Collinite</p></a>
+            <a class="link-card" href="/przygotowanie-auta-do-sprzedazy-lomza/"><h3>Auto do sprzedaży</h3><p class="muted">Odświeżenie przed sprzedażą</p></a>
+            <a class="link-card" href="/auto-detailing-lomza/"><h3>Auto detailing Łomża</h3><p class="muted">Detailing i motocykle</p></a>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- PROCESS ────────────────────────────────────────────────────── -->
-    <section id="process" class="border-t div py-16 lg:py-32">
-      <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="fade mb-10 lg:mb-14">
-          <p class="text-xs uppercase tracking-[0.38em] red">Proces</p>
-          <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl leading-[0.95] break-words">Od wyceny<br>do odbioru.</h2>
-        </div>
-        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">01</p>
-            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3 break-words">Wycena zdalna</h3>
-            <p class="text-sm leading-6 muted">Prześlij zdjęcia, przebieg i historię przechowywania pojazdu. Rekomendacja i wycena w ciągu 24 godzin.</p>
-          </div>
-          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">02</p>
-            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3 break-words">Potwierdzenie pakietu</h3>
-            <p class="text-sm leading-6 muted">Właściwy zakres usługi, dodatki i harmonogram potwierdzone na piśmie przed rozpoczęciem prac.</p>
-          </div>
-          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">03</p>
-            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3 break-words">Obróbka w studiu</h3>
-            <p class="text-sm leading-6 muted">Rejestracja przy przyjęciu. Korekta, zabezpieczenie i kontrola jakości w pełnym oświetleniu inspekcyjnym.</p>
-          </div>
-          <div class="fade border-t-2 pt-6" style="border-color:var(--red)">
-            <p class="text-xs uppercase tracking-[0.28em] faint mb-5">04</p>
-            <h3 class="text-base font-bold uppercase tracking-[0.06em] mb-3 break-words">Dokumentacja wydania</h3>
-            <p class="text-sm leading-6 muted">Zdjęcia przed i po, instrukcja pielęgnacji oraz zaproszenie do planu serwisowego.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PRICING ─────────────────────────────────────────────────────── -->
-    <section id="pricing" class="bg-layer border-t div py-16 lg:py-32">
-      <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="fade mb-10 lg:mb-14">
-          <p class="text-xs uppercase tracking-[0.38em] red">Pakiety</p>
-          <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl leading-[0.95] break-words">Uczciwy cennik.</h2>
-          <p class="mt-4 text-sm muted max-w-md">Ceny wywoławcze. Ostateczny koszt potwierdzany po wycenie — zawsze przed rozpoczęciem prac.</p>
-        </div>
-
-        <div class="fade grid gap-px" style="background:var(--line); border:1px solid var(--line); border-radius:4px; overflow:hidden;">
-          <div class="grid lg:grid-cols-3 gap-px" style="background:var(--line)">
-            
-            <div class="p-6 sm:p-8 flex flex-col gap-6" style="background:var(--bg)">
-              <div>
-                <p class="text-xs uppercase tracking-[0.28em] faint">Podstawowy</p>
-                <p class="mt-4 text-4xl sm:text-5xl font-black" style="font-variant-numeric:tabular-nums">650 zł</p>
-                <p class="mt-1 text-xs muted">od</p>
-              </div>
-              <p class="text-sm leading-6 muted border-t div pt-5">Bezpieczne mycie z zewnątrz, fronty felg, odkurzanie wnętrza, mycie szyb, odświeżenie plastików.</p>
-              <ul class="space-y-2 text-sm muted mt-auto">
-                <li class="flex gap-3"><span class="red font-bold">—</span>Bezpieczne mycie ręczne</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Czyszczenie felg i dressing opon</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Odkurzanie i czyszczenie wnętrza</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Szyby zewnątrz i wewnątrz</li>
-              </ul>
-            </div>
-
-            <div class="p-6 sm:p-8 flex flex-col gap-6 relative" style="background:var(--layer)">
-              <div class="absolute top-4 right-4 text-[10px] uppercase tracking-[0.1em] font-bold px-3 py-1 rounded text-center leading-tight" style="background:var(--red); color:#fff; max-width: 120px;">Najczęściej wybierany</div>
-              <div>
-                <p class="text-xs uppercase tracking-[0.28em] faint">Premium</p>
-                <p class="mt-4 text-4xl sm:text-5xl font-black" style="font-variant-numeric:tabular-nums">1300 zł</p>
-                <p class="mt-1 text-xs muted">od</p>
-              </div>
-              <p class="text-sm leading-6 muted border-t div pt-5">Dodatkowo głębokie pranie wnętrza, dekontaminacja lakieru, podbicie połysku, sealant.</p>
-              <ul class="space-y-2 text-sm muted mt-auto">
-                <li class="flex gap-3"><span class="red font-bold">—</span>Wszystko z pakietu Podstawowego</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Głębokie czyszczenie wnętrza</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Dekontaminacja glinką</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Podbicie połysku i sealant</li>
-              </ul>
-            </div>
-
-            <div class="p-6 sm:p-8 flex flex-col gap-6" style="background:var(--bg)">
-              <div>
-                <p class="text-xs uppercase tracking-[0.28em] faint">Korekta + Powłoka</p>
-                <p class="mt-4 text-4xl sm:text-5xl font-black" style="font-variant-numeric:tabular-nums">3500 zł</p>
-                <p class="mt-1 text-xs muted">od</p>
-              </div>
-              <p class="text-sm leading-6 muted border-t div pt-5">Pełna korekta lakieru, powłoka ceramiczna, zabezpieczenie szyb i felg, plan serwisowy.</p>
-              <ul class="space-y-2 text-sm muted mt-auto">
-                <li class="flex gap-3"><span class="red font-bold">—</span>Wszystko z pakietu Premium</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Wieloetapowa korekta lakieru</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Powłoka ceramiczna (2-5 lat)</li>
-                <li class="flex gap-3"><span class="red font-bold">—</span>Zabezpieczenie felg i szyb</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <p class="fade mt-5 text-xs muted">Dodatki: komora silnika, pielęgnacja skóry, eliminacja zapachów, odbiór concierge.</p>
-      </div>
-    </section>
-
-    <!-- TESTIMONIALS ──────────────────────────────────────────────── -->
-    <section class="border-t div py-16 lg:py-24">
-      <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="fade grid gap-10 lg:grid-cols-3">
-          <blockquote class="space-y-4">
-            <p class="text-base leading-7 muted">"Lakier znowu miał prawdziwą głębię. Korekta była metodyczna, bez pośpiechu. Usługa odbioru sprawiła, że wszystko było bezproblemowe."</p>
-            <footer class="text-xs uppercase tracking-[0.22em] faint">— Mark T., BMW M3 Comp</footer>
-          </blockquote>
-          <blockquote class="space-y-4">
-            <p class="text-base leading-7 muted">"Zamówiłem detailing Premium i skończyłem na planie serwisowym dla obu aut. Najlepsza decyzja, jaką podjąłem dla moich samochodów."</p>
-            <footer class="text-xs uppercase tracking-[0.22em] faint">— Priya S., Range Rover Sport</footer>
-          </blockquote>
-          <blockquote class="space-y-4">
-            <p class="text-base leading-7 muted">"Powłoka ceramiczna wytrzymała całą zimę. Sprzedałem Porsche z góry za znacznie więcej niż oczekiwałem. Warta każdej złotówki."</p>
-            <footer class="text-xs uppercase tracking-[0.22em] faint">— James H., 992 Carrera S</footer>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT ────────────────────────────────────────────────────── -->
-    <section id="contact" class="bg-layer border-t div py-16 lg:py-32">
-      <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="fade grid gap-12 lg:gap-16 lg:grid-cols-[1fr_1.5fr]">
-          <div>
-            <p class="text-xs uppercase tracking-[0.38em] red">Kontakt</p>
-            <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl leading-[0.95] break-words">Zacznij od zdjęcia.</h2>
-            <p class="mt-5 text-sm leading-7 muted">Prześlij kilka zdjęć lakieru i wnętrza. Zarekomendujemy pakiet i wyślemy wycenę w ciągu 24 godzin — bez zobowiązań.</p>
-            <div class="mt-8 space-y-3 text-sm muted">
-              <p class="uppercase tracking-[0.14em] text-xs faint">Lokalizacja</p>
-              <p>Wizyty w studiu wyłącznie po umówieniu</p>
-              <p>Odbiór: Łomża</p>
-              <p class="mt-5 uppercase tracking-[0.14em] text-xs faint">Godziny</p>
-              <p>Pon – Sob · 08:00–18:00</p>
-            </div>
-            <div class="mt-8 space-y-3">
-              <p class="uppercase tracking-[0.14em] text-xs faint">Obserwuj lub skontaktuj się przez</p>
-              <div class="flex gap-4 pt-1">
-                <a href="https://www.facebook.com/rysiulaa" target="_blank" rel="noopener noreferrer" aria-label="Facebook — Gladiator Garage" class="flex items-center gap-2.5 text-sm muted hover:text-[var(--copy)] transition-colors group">
-                  <span class="flex h-9 w-9 items-center justify-center rounded border div group-hover:bg-white/5 transition-colors flex-shrink-0">
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-                      <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.095 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.532-4.697 1.313 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.887v2.253h3.328l-.532 3.49h-2.796V24C19.612 23.095 24 18.1 24 12.073z" />
-                    </svg>
-                  </span>
-                  <span>Facebook</span>
-                </a>
-                <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer" aria-label="Instagram — Gladiator Garage" class="flex items-center gap-2.5 text-sm muted hover:text-[var(--copy)] transition-colors group">
-                  <span class="flex h-9 w-9 items-center justify-center rounded border div group-hover:bg-white/5 transition-colors flex-shrink-0">
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
-                    </svg>
-                  </span>
-                  <span>Instagram</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <form id="contact-form" aria-label="Formularz kontaktowy" class="fade space-y-5" novalidate>
-            <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
-              <label for="gg_hp">Website</label>
-              <input type="text" id="gg_hp" name="gg_hp" tabindex="-1" autocomplete="off" value="" />
-            </div>
-
-            <div class="grid gap-4 sm:grid-cols-2">
-              <label class="block space-y-2">
-                <span class="text-xs uppercase tracking-[0.2em] faint">Imię i nazwisko</span>
-                <input id="f-name" type="text" required autocomplete="name" placeholder="Jan Kowalski" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-              </label>
-              <label class="block space-y-2">
-                <span class="text-xs uppercase tracking-[0.2em] faint">E-mail</span>
-                <input id="f-email" type="email" required autocomplete="email" placeholder="jan@example.com" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-              </label>
-              <label class="block space-y-2 sm:col-span-2">
-                <span class="text-xs uppercase tracking-[0.2em] faint">Telefon <span class="faint normal-case tracking-normal">(opcjonalnie)</span></span>
-                <input id="f-phone" type="tel" autocomplete="tel" placeholder="+48 500 000 000" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-              </label>
-              <label class="block space-y-2 sm:col-span-2">
-                <span class="text-xs uppercase tracking-[0.2em] faint">Pojazd</span>
-                <input id="f-vehicle" type="text" autocomplete="off" placeholder="2023 Porsche Cayenne GTS" class="block w-full h-11 rounded border div bg-transparent px-4 text-sm outline-none focus:border-[var(--red)] transition-colors" />
-              </label>
-              <label class="block space-y-2 sm:col-span-2">
-                <span class="text-xs uppercase tracking-[0.2em] faint">Usługa</span>
-                <select id="f-service" class="block w-full h-11 rounded border div bg-[var(--layer)] px-4 text-sm outline-none focus:border-[var(--red)] transition-colors">
-                  <option>Pakiet Premium</option>
-                  <option>Korekta lakieru</option>
-                  <option>Powłoka ceramiczna</option>
-                  <option>Renowacja wnętrza</option>
-                  <option>Plan serwisowy</option>
-                </select>
-              </label>
-              <label class="block space-y-2 sm:col-span-2">
-                <span class="text-xs uppercase tracking-[0.2em] faint">Uwagi</span>
-                <textarea id="f-message" rows="4" placeholder="Stan lakieru, znane usterki, preferowany pakiet…" class="block w-full rounded border div bg-transparent px-4 py-3 text-sm outline-none focus:border-[var(--red)] transition-colors resize-none"></textarea>
-              </label>
-            </div>
-
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-1">
-              <p class="text-xs faint w-full sm:w-auto text-center sm:text-left">Odpowiedź w ciągu 24 godzin.</p>
-              <button type="submit" id="form-submit-btn" class="inline-flex items-center justify-center gap-2 rounded px-7 h-11 text-sm font-bold tracking-wide btn-primary w-full sm:w-auto">
-                Wyślij wiadomość
-              </button>
-            </div>
-
-            <div id="form-feedback" role="alert" aria-live="polite" class="hidden text-sm text-center py-3 px-4 rounded"></div>
-          </form>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ── FOOTER ─────────────────────────────────────────────────────── -->
-  <footer class="border-t div">
-    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-6 text-xs faint sm:flex-row sm:items-center sm:justify-between lg:px-8">
-      <p>© 2026 Gladiator Garage Auto Detail · Łomża</p>
-      <div class="flex flex-wrap items-center gap-4 sm:gap-5">
-        <a href="#services" class="hover:text-[var(--copy)] transition-colors">Usługi</a>
-        <a href="#pricing" class="hover:text-[var(--copy)] transition-colors">Cennik</a>
-        <a href="#contact" class="hover:text-[var(--copy)] transition-colors">Kontakt</a>
-        <span class="opacity-30 hidden sm:inline">·</span>
-        <a href="https://www.facebook.com/rysiulaa" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-[var(--copy)] transition-colors">
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.095 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.532-4.697 1.313 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.887v2.253h3.328l-.532 3.49h-2.796V24C19.612 23.095 24 18.1 24 12.073z" /></svg>
-        </a>
-        <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-[var(--copy)] transition-colors">
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
-        </a>
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <p>© 2026 Gladiator Garage · Towarowa 37, Łomża</p>
+        <p><a data-call-cta="number" href="#kontakt">Zadzwoń</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="/myjnia-reczna-lomza/">Myjnia ręczna</a>
+        <a href="/pranie-tapicerki-lomza/">Pranie tapicerki</a>
+        <a href="/polerowanie-lakieru-lomza/">Polerowanie lakieru</a>
+        <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Auto do sprzedaży</a>
+        <a href="/auto-detailing-lomza/">Auto detailing</a>
+        <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Facebook</a>
       </div>
     </div>
   </footer>
 
-  <!-- ── SCRIPTS ────────────────────────────────────────────────────── -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      
-      // ── 1. Theme Toggle ──
-      const root = document.documentElement;
-      const themeBtn = document.querySelector('[data-theme-toggle]');
-      let theme = 'dark';
-      root.setAttribute('data-theme', theme);
-      if (themeBtn) {
-        themeBtn.addEventListener('click', () => {
-          theme = theme === 'dark' ? 'light' : 'dark';
-          root.setAttribute('data-theme', theme);
-        });
-      }
+  <div class="callbar" role="region" aria-label="Szybki kontakt">
+    <a class="btn btn-primary" data-call-cta="number" href="#kontakt">Zadzwoń</a>
+    <a class="btn btn-ghost" href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Facebook</a>
+  </div>
 
-      // ── 2. Mobile Menu Toggle ──
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      const mobileLinks = document.querySelectorAll('.mobile-link');
-      if (mobileBtn && mobileMenu) {
-        mobileBtn.addEventListener('click', () => {
-          mobileMenu.classList.toggle('open');
-        });
-        mobileLinks.forEach(link => {
-          link.addEventListener('click', () => mobileMenu.classList.remove('open'));
-        });
-      }
-
-      // ── 3. Before/After Sliders ──
-      document.querySelectorAll('.ba-wrap').forEach(wrap => {
-        const afterImg = wrap.querySelector('.ba-img-after');
-        const handle = wrap.querySelector('.ba-handle');
-        let dragging = false;
-        let pct = 50;
-        function setPos(clientX) {
-          const rect = wrap.getBoundingClientRect();
-          pct = Math.max(1, Math.min(99, ((clientX - rect.left) / rect.width) * 100));
-          afterImg.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
-          handle.style.left = pct + '%';
-        }
-        setPos(wrap.getBoundingClientRect().left + wrap.getBoundingClientRect().width * 0.5);
-        wrap.addEventListener('mousedown', e => { dragging = true; setPos(e.clientX); e.preventDefault(); });
-        window.addEventListener('mousemove', e => { if (dragging) setPos(e.clientX); });
-        window.addEventListener('mouseup', () => { dragging = false; });
-        wrap.addEventListener('touchstart', e => { dragging = true; setPos(e.touches[0].clientX); }, { passive: true });
-        window.addEventListener('touchmove', e => { if (dragging) setPos(e.touches[0].clientX); }, { passive: true });
-        window.addEventListener('touchend', () => { dragging = false; });
-      });
-
-      // ── 4. Form Logic ──
-      const loadTime = Date.now();
-      const form = document.getElementById('contact-form');
-      const feedback = document.getElementById('form-feedback');
-      if (form) {
-        const val = id => (document.getElementById(id) || {}).value || '';
-        const isEmail = s => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.trim());
-        const setError = (id, msg) => {
-          const el = document.getElementById(id);
-          if (!el) return;
-          el.style.borderColor = 'var(--red)';
-          const errId = id + '-err';
-          if (document.getElementById(errId)) document.getElementById(errId).remove();
-          const err = document.createElement('p');
-          err.id = errId; err.textContent = msg; err.style.cssText = 'font-size:.72rem;color:var(--red);margin-top:.25rem;';
-          el.parentNode.appendChild(err);
-        };
-        const clearErrors = () => {
-          form.querySelectorAll('input, textarea').forEach(el => el.style.borderColor = '');
-          form.querySelectorAll('[id$="-err"]').forEach(el => el.remove());
-        };
-        const showFeedback = (msg, success) => {
-          if (!feedback) return;
-          feedback.textContent = msg;
-          feedback.className = 'text-sm text-center py-3 px-4 rounded ' + (success ? 'bg-green-900/30 text-green-300 border border-green-800/40' : 'bg-red-900/30 text-red-300 border border-red-800/40');
-          feedback.classList.remove('hidden');
-          if (success) setTimeout(() => feedback.classList.add('hidden'), 7000);
-        };
-
-        form.addEventListener('submit', e => {
-          e.preventDefault();
-          clearErrors();
-          const hp = form.querySelector('#gg_hp');
-          if (hp && hp.value.trim() !== '') return;
-          if (Date.now() - loadTime < 2500) return;
-
-          const name = val('f-name').trim(), email = val('f-email').trim(), vehicle = val('f-vehicle').trim(), service = (document.getElementById('f-service') || {}).value || '', message = val('f-message').trim(), phone = val('f-phone').trim();
-          let errors = false;
-
-          if (!name) { setError('f-name', 'Podaj imię i nazwisko.'); errors = true; }
-          if (!isEmail(email)) { setError('f-email', 'Podaj prawidłowy adres e-mail.'); errors = true; }
-          if (errors) return;
-
-          const to = 'Bogdanwalkuski@gmail.com';
-          const subj = 'Zapytanie — Gladiator Garage';
-          const body = `Imię: ${name}\nE-mail: ${email}\nTelefon: ${phone || '—'}\nPojazd: ${vehicle || '—'}\nUsługa: ${service}\n\nUwagi:\n${message || '—'}`;
-          window.location.href = `mailto:${to}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
-
-          showFeedback('Otwieramy Twój program pocztowy z gotową wiadomością. Wystarczy ją wysłać!', true);
-          setTimeout(() => { form.reset(); clearErrors(); }, 1500);
-        });
-
-        ['f-name', 'f-email'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.addEventListener('input', () => { el.style.borderColor = ''; const err = document.getElementById(id + '-err'); if (err) err.remove(); });
-        });
-      }
-    });
-  </script>
-
+  <script src="/contact-guard.js" defer></script>
+  <script src="/site.js" defer></script>
 </body>
 </html>
