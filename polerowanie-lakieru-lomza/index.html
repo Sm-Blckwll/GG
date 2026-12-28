@@ -15,6 +15,7 @@
   <meta property="og:description" content="Polerowanie lakieru One-Step w Łomży i zabezpieczenie woskiem Collinite. Gladiator Garage, Towarowa 37. Zadzwoń i umów polerowanie." />
   <meta property="og:url" content="https://gladiator-garage.com/polerowanie-lakieru-lomza/" />
   <meta property="og:image" content="https://gladiator-garage.com/hero.jpg" />
+  <meta property="og:image:alt" content="Polerowanie lakieru w Gladiator Garage w Łomży" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Polerowanie lakieru Łomża | One-Step i wosk Collinite" />
   <meta name="twitter:description" content="Polerowanie lakieru One-Step w Łomży i zabezpieczenie woskiem Collinite. Gladiator Garage, Towarowa 37. Zadzwoń i umów polerowanie." />
@@ -24,10 +25,10 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
+  <script src="/assets/consent.js"></script>
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -49,7 +50,29 @@
         "Białystok"
       ],
       "provider": {
-        "@id": "https://gladiator-garage.com/#business"
+        "@type": "AutoWash",
+        "@id": "https://gladiator-garage.com/#business",
+        "name": "Gladiator Garage",
+        "url": "https://gladiator-garage.com/",
+        "telephone": "+48 736 636 360",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Towarowa 37",
+          "postalCode": "18-400",
+          "addressLocality": "Łomża",
+          "addressCountry": "PL"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Łomża" },
+          { "@type": "City", "name": "Piątnica" },
+          { "@type": "City", "name": "Jeziorko" },
+          { "@type": "City", "name": "Nowogród" },
+          { "@type": "City", "name": "Zbójna" },
+          { "@type": "City", "name": "Zambrów" },
+          { "@type": "City", "name": "Kolno" },
+          { "@type": "City", "name": "Ostrołęka" },
+          { "@type": "City", "name": "Białystok" }
+        ]
       }
     },
     {
@@ -265,9 +288,11 @@
         <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Auto do sprzedaży</a>
         <a href="/auto-detailing-lomza/">Detailing i motocykle</a>
       </nav>
-      <nav aria-label="Social">
+      <nav aria-label="Informacje">
         <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Facebook</a>
         <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="/polityka-prywatnosci/">Polityka prywatności</a>
+        <button type="button" class="cookie-settings" data-cookie-settings>Ustawienia cookies</button>
       </nav>
     </div>
   </footer>

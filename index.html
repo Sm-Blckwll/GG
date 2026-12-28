@@ -28,10 +28,10 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
+  <script src="/assets/consent.js"></script>
 
   <script type="application/ld+json">
   {
@@ -42,6 +42,7 @@
         "@id": "https://gladiator-garage.com/#business",
         "name": "Gladiator Garage",
         "url": "https://gladiator-garage.com/",
+        "telephone": "+48 736 636 360",
         "image": [
           "https://gladiator-garage.com/hero.jpg",
           "https://gladiator-garage.com/logo-gg.jpg"
@@ -380,9 +381,11 @@
         <a href="/przygotowanie-auta-do-sprzedazy-lomza/">Przygotowanie auta do sprzedaży</a>
         <a href="/auto-detailing-lomza/">Detailing i motocykle</a>
       </nav>
-      <nav aria-label="Social">
+      <nav aria-label="Informacje">
         <a href="https://www.facebook.com/p/Gladiator-Garage-61590533757569/" target="_blank" rel="noopener noreferrer">Facebook</a>
         <a href="https://www.instagram.com/gladiator_garage_99/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="/polityka-prywatnosci/">Polityka prywatności</a>
+        <button type="button" class="cookie-settings" data-cookie-settings>Ustawienia cookies</button>
       </nav>
     </div>
   </footer>
