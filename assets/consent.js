@@ -66,8 +66,6 @@
     if (!banner) return;
     banner.hidden = false;
     document.body.classList.add("cookie-banner-open");
-    var accept = banner.querySelector("[data-cookie-accept]");
-    if (accept) accept.focus();
   }
 
   function ensureBanner() {

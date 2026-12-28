@@ -653,6 +653,10 @@ p { color: var(--muted); }
 
 .cookie-banner[hidden] { display: none; }
 
+body.cookie-banner-open {
+  padding-bottom: 140px;
+}
+
 .cookie-banner-inner {
   display: flex;
   align-items: center;
@@ -681,7 +685,7 @@ p { color: var(--muted); }
 }
 
 .cookie-banner-actions .btn {
-  min-width: 132px;
+  min-width: 140px;
 }
 
 .cookie-settings {
